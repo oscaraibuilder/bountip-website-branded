@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -8,8 +7,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-
-/* ─── RESET ──────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { font-size: 16px; scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
 body { font-family: 'DM Sans', sans-serif; color: #1C2B24; background: #F8FAF9; overflow-x: hidden; }
@@ -18,11 +15,9 @@ a { color: inherit; text-decoration: none; }
 ul { list-style: none; }
 button { cursor: pointer; font-family: inherit; border: none; background: none; }
 
-/* ─── TOKENS ─────────────────────────────────────────── */
 :root {
 --green: #2DB84B;
 --green-dark: #1E9438;
---green-deep: #0D6E30;
 --green-tint: #E8F8ED;
 --amber: #F5A623;
 --mint: #00E5A0;
@@ -49,270 +44,174 @@ button { cursor: pointer; font-family: inherit; border: none; background: none; 
 --transition: 240ms cubic-bezier(.4,0,.2,1);
 }
 
-/* ─── TYPOGRAPHY ─────────────────────────────────────── */
-.t-display {
-font-family: 'Syne', sans-serif;
-font-size: clamp(2.6rem, 5.5vw, 4.6rem);
-font-weight: 800;
-line-height: 1.04;
-letter-spacing: -.04em;
-color: var(--white);
-}
+.t-display { font-family: 'Syne', sans-serif; font-size: clamp(2.6rem, 5.5vw, 4.6rem); font-weight: 800; line-height: 1.04; letter-spacing: -.04em; color: var(--white); }
 .t-display em { font-style: normal; color: var(--mint); }
-
-.t-h2 {
-font-family: 'Syne', sans-serif;
-font-size: clamp(1.8rem, 3vw, 2.7rem);
-font-weight: 700;
-line-height: 1.15;
-letter-spacing: -.03em;
-color: var(--ink-900);
-}
-.t-h3 {
-font-family: 'Syne', sans-serif;
-font-size: 1.25rem;
-font-weight: 700;
-line-height: 1.25;
-letter-spacing: -.015em;
-color: var(--ink-900);
-}
-.t-eyebrow {
-font-size: .72rem;
-font-weight: 700;
-letter-spacing: .14em;
-text-transform: uppercase;
-color: var(--green);
-}
+.t-h2 { font-family: 'Syne', sans-serif; font-size: clamp(1.8rem, 3vw, 2.7rem); font-weight: 700; line-height: 1.15; letter-spacing: -.03em; color: var(--ink-900); }
+.t-h3 { font-family: 'Syne', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--ink-900); }
+.t-eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--green); }
 .t-eyebrow–light { color: var(--mint); }
-
 .t-body { font-size: 1rem; line-height: 1.7; color: var(--ink-500); }
 .t-body–lg { font-size: 1.1rem; line-height: 1.65; color: rgba(255,255,255,.6); }
-.t-mono { font-family: 'DM Mono', monospace; }
 
-/* ─── LAYOUT ─────────────────────────────────────────── */
 .container { max-width: 1152px; margin: 0 auto; padding: 0 28px; }
 .section { padding: 100px 0; }
-.section–tighter { padding: 72px 0; }
-.section–dark { background: var(--dark-bg); }
 .section–tinted { background: var(--ink-050); }
 
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 
-/* ─── BUTTONS ────────────────────────────────────────── */
-.btn {
-display: inline-flex; align-items: center; gap: 8px;
-font-weight: 600; font-size: .95rem; border-radius: var(--radius-md);
-padding: 13px 26px; transition: all var(--transition); white-space: nowrap;
-}
-.btn–primary {
-background: var(--green); color: white;
-box-shadow: 0 2px 10px rgba(45,184,75,.35);
-}
-.btn–primary:hover {
-background: var(--green-dark);
-box-shadow: 0 4px 20px rgba(45,184,75,.45);
-transform: translateY(-1px);
-}
-.btn–primary-lg {
-background: var(--green); color: white;
-font-size: 1.05rem; padding: 16px 32px; border-radius: var(--radius-lg);
-box-shadow: 0 4px 20px rgba(45,184,75,.40);
-}
-.btn–primary-lg:hover {
-background: var(--green-dark);
-box-shadow: 0 6px 28px rgba(45,184,75,.50);
-transform: translateY(-2px);
-}
-.btn–ghost {
-background: rgba(255,255,255,.08); color: white;
-border: 1.5px solid rgba(255,255,255,.20);
-backdrop-filter: blur(6px);
-font-size: 1.05rem; padding: 15px 30px; border-radius: var(--radius-lg);
-}
-.btn–ghost:hover { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.35); }
-.btn–outline {
-background: transparent; color: var(--green);
-border: 1.5px solid var(--green); font-size: .95rem; padding: 12px 24px;
-}
-.btn–outline:hover { background: var(--green-tint); }
+.btn { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: .95rem; border-radius: var(--radius-md); padding: 13px 26px; transition: all var(--transition); }
+.btn–primary { background: var(--green); color: white; box-shadow: 0 2px 10px rgba(45,184,75,.35); }
+.btn–primary:hover { background: var(--green-dark); box-shadow: 0 4px 20px rgba(45,184,75,.45); transform: translateY(-1px); }
+.btn–primary-lg { background: var(--green); color: white; font-size: 1.05rem; padding: 16px 32px; border-radius: var(--radius-lg); box-shadow: 0 4px 20px rgba(45,184,75,.40); }
+.btn–primary-lg:hover { background: var(--green-dark); box-shadow: 0 6px 28px rgba(45,184,75,.50); transform: translateY(-2px); }
+.btn–ghost { background: rgba(255,255,255,.08); color: white; border: 1.5px solid rgba(255,255,255,.20); font-size: 1.05rem; padding: 15px 30px; border-radius: var(--radius-lg); }
+.btn–ghost:hover { background: rgba(255,255,white,.14); border-color: rgba(255,255,255,.35); }
 
-/* ─── NAVIGATION ─────────────────────────────────────── */
-.nav {
-position: fixed; top: 0; left: 0; right: 0; z-index: 200;
-height: 66px; display: flex; align-items: center;
-background: rgba(248,250,249,.92);
-backdrop-filter: blur(16px) saturate(1.5);
-border-bottom: 1px solid var(--ink-100);
-transition: box-shadow var(--transition);
-}
-.nav.scrolled { box-shadow: var(--shadow-md); }
-.nav__inner {
-max-width: 1152px; margin: 0 auto; padding: 0 28px;
-width: 100%; display: flex; align-items: center; justify-content: space-between;
-}
-.nav__logo {
-display: flex; align-items: center; gap: 10px;
-}
-.nav__logo-icon {
-width: 36px; height: 36px;
-}
-.nav__logo-text {
-font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 800;
-color: var(--ink-700); letter-spacing: -.02em;
-}
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; height: 66px; display: flex; align-items: center; background: rgba(248,250,249,.92); backdrop-filter: blur(16px); border-bottom: 1px solid var(--ink-100); }
+.nav__inner { max-width: 1152px; margin: 0 auto; padding: 0 28px; width: 100%; display: flex; align-items: center; justify-content: space-between; }
+.nav__logo { display: flex; align-items: center; gap: 10px; }
+.nav__logo-icon { width: 36px; height: 36px; }
+.nav__logo-text { font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 800; color: var(--ink-700); }
 .nav__actions { display: flex; align-items: center; gap: 12px; }
 .nav__login { font-size: .875rem; font-weight: 500; color: var(--ink-500); }
 
-/* ─── FOOTER ─────────────────────────────────────────── */
-.footer {
-background: var(--ink-900); padding: 64px 0 32px;
-}
+.footer { background: var(--ink-900); padding: 64px 0 32px; }
 .footer__grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 56px; }
-.footer__brand {}
 .footer__logo { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
 .footer__logo-text { font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 800; color: white; }
 .footer__tagline { font-size: .875rem; color: rgba(255,255,255,.35); line-height: 1.6; max-width: 28ch; }
-.footer__col-title { font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.25); margin-bottom: 16px; }
+.footer__col-title { font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,white,.25); margin-bottom: 16px; }
 .footer__links { display: flex; flex-direction: column; gap: 10px; }
-.footer__link { font-size: .875rem; color: rgba(255,255,255,.45); transition: color var(--transition); }
+.footer__link { font-size: .875rem; color: rgba(255,255,white,.45); }
 .footer__link:hover { color: white; }
 
-/* HERO */
-.hero {
-background: var(--dark-bg); padding: 160px 0 100px; position: relative; overflow: hidden;
-}
-.hero::before {
-content: ''; position: absolute; inset: 0;
-background:
-radial-gradient(ellipse 70% 55% at 65% 35%, rgba(45,184,75,.13) 0%, transparent 65%),
-radial-gradient(ellipse 40% 35% at 85% 75%, rgba(0,229,160,.05) 0%, transparent 55%);
-pointer-events: none;
-}
-.hero__grid {
-display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center;
-position: relative; z-index: 1;
-}
-.hero__eyebrow {
-display: inline-flex; align-items: center; gap: 8px;
-padding: 6px 14px; border-radius: 999px;
-background: rgba(0,229,160,.10); border: 1px solid rgba(0,229,160,.20);
-margin-bottom: 28px;
-}
+.hero { background: var(--dark-bg); padding: 160px 0 100px; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 70% 55% at 65% 35%, rgba(45,184,75,.13) 0%, transparent 65%); pointer-events: none; }
+.hero__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; position: relative; z-index: 1; }
+.hero__eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(0,229,160,.10); border: 1px solid rgba(0,229,160,.20); margin-bottom: 28px; }
 .hero__ctas { display: flex; align-items: center; gap: 16px; margin-top: 36px; }
-.hero__trust {
-margin-top: 52px; padding-top: 36px;
-border-top: 1px solid rgba(255,255,255,.07);
-display: flex; align-items: center; gap: 40px;
-}
-.hero__trust-number {
-font-family: 'Syne', sans-serif; font-size: 1.7rem; font-weight: 800;
-color: white; letter-spacing: -.03em;
-}
-.hero__trust-label { font-size: .78rem; color: rgba(255,255,255,.35); margin-top: 3px; font-weight: 500; }
+.hero__trust { margin-top: 52px; padding-top: 36px; border-top: 1px solid rgba(255,255,white,.07); display: flex; align-items: center; gap: 40px; }
+.hero__trust-number { font-family: 'Syne', sans-serif; font-size: 1.7rem; font-weight: 800; color: white; }
+.hero__trust-label { font-size: .78rem; color: rgba(255,255,white,.35); margin-top: 3px; }
 
-/* SOLUTIONS HERO */
-.solutions-hero {
-background: var(--dark-bg); padding: 120px 0 80px; text-align: center;
-position: relative; overflow: hidden;
-}
-.solutions-hero::before {
-content: ''; position: absolute; inset: 0;
-background: radial-gradient(ellipse 50% 50% at 50% 40%, rgba(45,184,75,.12) 0%, transparent 60%);
-pointer-events: none;
-}
+.solutions-hero { background: var(--dark-bg); padding: 120px 0 80px; text-align: center; position: relative; overflow: hidden; }
+.solutions-hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 50% 50% at 50% 40%, rgba(45,184,75,.12) 0%, transparent 60%); pointer-events: none; }
 .solutions-hero__inner { position: relative; z-index: 1; }
-.solutions-hero__sub { font-size: 1.1rem; color: rgba(255,255,ffffff,.5); max-width: 52ch; margin: 20px auto 0; }
-
+.solutions-hero__sub { font-size: 1.1rem; color: rgba(255,255,white,.5); max-width: 52ch; margin: 20px auto 0; }
 .segment-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: -60px; position: relative; z-index: 2; }
-.segment-card {
-background: white; border-radius: var(--radius-xl);
-border: 1px solid var(--ink-100); box-shadow: var(--shadow-lg);
-padding: 36px 28px;
-}
-.segment-card__icon {
-width: 56px; height: 56px; border-radius: var(--radius-lg);
-background: var(--green-tint); display: flex; align-items: center; justify-content: center;
-margin-bottom: 20px;
-}
+.segment-card { background: white; border-radius: var(--radius-xl); border: 1px solid var(--ink-100); box-shadow: var(--shadow-lg); padding: 36px 28px; }
+.segment-card__icon { width: 56px; height: 56px; border-radius: var(--radius-lg); background: var(--green-tint); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
 .segment-card__title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.15rem; color: var(--ink-900); margin-bottom: 10px; }
 .segment-card__desc { font-size: .875rem; line-height: 1.65; color: var(--ink-500); margin-bottom: 20px; }
 .segment-card__modules { display: flex; flex-wrap: wrap; gap: 6px; }
-.module-tag {
-font-size: .72rem; font-weight: 600; padding: 4px 10px;
-border-radius: 999px; background: var(--green-tint); color: var(--green-dark);
-}
+.module-tag { font-size: .72rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: var(--green-tint); color: var(--green-dark); }
 
-/* POSITIONING */
-.pos-diagram {
-background: white; border-radius: var(--radius-2xl);
-border: 1px solid var(--ink-100); box-shadow: var(--shadow-md);
-padding: 48px; display: flex; align-items: center; justify-content: center;
-gap: 16px; flex-wrap: wrap;
-}
-.pos-node {
-border-radius: var(--radius-lg); padding: 20px 28px; text-align: center;
-border: 1px solid var(--ink-100); min-width: 160px;
-background: var(--ink-050);
-}
-.pos-node–bountip {
-background: var(--green); border-color: var(--green-dark);
-box-shadow: 0 8px 32px rgba(45,184,75,.30);
-transform: scale(1.06);
-}
-.pos-node__label {
-font-size: .7rem; font-weight: 700; letter-spacing: .1em;
-text-transform: uppercase; color: var(--ink-300); margin-bottom: 8px;
-}
-.pos-node–bountip .pos-node__label { color: rgba(255,255,255,.65); }
-.pos-node__name {
-font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1rem; color: var(--ink-900);
-}
+.module-tabs { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid var(--ink-100); margin-bottom: 56px; }
+.module-tab { padding: 12px 20px; font-size: .875rem; font-weight: 600; color: var(--ink-300); cursor: pointer; border-radius: var(--radius-sm) var(--radius-sm) 0 0; border-bottom: 2px solid transparent; margin-bottom: -1px; display: flex; align-items: center; gap: 8px; }
+.module-tab.active { color: var(--green); border-bottom-color: var(--green); background: var(--green-tint); }
+.module-tab:hover:not(.active) { color: var(--ink-700); background: var(--ink-050); }
+.module-panel { display: none; }
+.module-panel.active { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+
+.feature-list { display: flex; flex-direction: column; gap: 16px; margin-top: 28px; }
+.feature-item { display: flex; align-items: flex-start; gap: 12px; }
+.feature-icon { width: 36px; height: 36px; border-radius: var(--radius-sm); background: var(--green-tint); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.feature-item__title { font-weight: 600; font-size: .9rem; color: var(--ink-900); margin-bottom: 3px; }
+.feature-item__desc { font-size: .85rem; color: var(--ink-500); }
+
+.module-screen { background: white; border-radius: var(--radius-xl); border: 1px solid var(--ink-100); box-shadow: var(--shadow-lg); overflow: hidden; }
+.module-screen__header { padding: 14px 18px; background: var(--ink-050); border-bottom: 1px solid var(--ink-100); display: flex; align-items: center; justify-content: space-between; }
+.module-screen__title { font-size: .8rem; font-weight: 700; color: var(--ink-700); }
+.module-screen__badge { font-size: .68rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; letter-spacing: .05em; text-transform: uppercase; font-family: 'DM Mono', monospace; }
+.badge–warn { background: rgba(245,166,35,.12); color: var(--amber); }
+.badge–live { background: rgba(45,184,75,.12); color: var(--green-dark); }
+.module-screen__body { padding: 18px; }
+
+.bar-chart { display: flex; flex-direction: column; gap: 10px; }
+.bar-row { display: flex; align-items: center; gap: 10px; }
+.bar-label { font-size: .75rem; color: var(--ink-500); width: 110px; flex-shrink: 0; font-family: 'DM Mono', monospace; }
+.bar-track { flex: 1; height: 10px; background: var(--ink-050); border-radius: 999px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 999px; transition: width 1s ease; }
+.bar-fill–green { background: var(--green); }
+.bar-fill–amber { background: var(--amber); }
+.bar-fill–red { background: #F87171; }
+.bar-value { font-size: .72rem; font-weight: 700; width: 44px; text-align: right; font-family: 'DM Mono', monospace; color: var(--ink-700); }
+
+.mini-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-top: 16px; }
+.mini-stat { background: var(--ink-050); border-radius: var(--radius-md); padding: 12px; text-align: center; }
+.mini-stat__val { font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 800; color: var(--ink-900); }
+.mini-stat__lbl { font-size: .68rem; color: var(--ink-300); margin-top: 2px; font-weight: 600; text-transform: uppercase; }
+
+.steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 0; position: relative; }
+.steps::before { content: ''; position: absolute; top: 40px; left: calc(16.66% + 16px); right: calc(16.66% + 16px); height: 1px; background: linear-gradient(90deg, var(--ink-100), var(--green), var(--ink-100)); }
+.step { padding: 0 24px; text-align: center; }
+.step__num { width: 52px; height: 52px; border-radius: 50%; background: white; border: 2px solid var(--green); display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--green); position: relative; z-index: 1; box-shadow: 0 0 0 6px var(--canvas); }
+.step__title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.1rem; color: var(--ink-900); margin-bottom: 12px; }
+.step__desc { font-size: .9rem; line-height: 1.65; color: var(--ink-500); }
+.step__compat { margin-top: 16px; font-size: .78rem; color: var(--ink-300); font-style: italic; }
+
+.comp-table { width: 100%; border-collapse: collapse; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md); font-size: .875rem; }
+.comp-table th { padding: 16px 20px; text-align: left; background: var(--ink-900); font-family: 'Syne', sans-serif; font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: rgba(255,255,white,.5); }
+.comp-table th.col-b { background: var(--green); color: white; }
+.comp-table td { padding: 13px 20px; background: white; border-bottom: 1px solid var(--ink-100); color: var(--ink-700); }
+.comp-table td.col-b { background: rgba(45,184,75,.04); font-weight: 600; }
+.comp-table tr:last-child td { border-bottom: none; }
+.comp-table tr:hover td { background: var(--ink-050); }
+.comp-table tr:hover td.col-b { background: rgba(45,184,75,.07); }
+.check { display: inline-flex; align-items: center; gap: 5px; }
+.check–yes { color: var(--green-dark); }
+.check–no { color: var(--ink-100); }
+.check–part { color: var(--amber); }
+
+.diff-blocks { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 52px; }
+.diff-block { padding: 28px; border-radius: var(--radius-xl); border: 1px solid var(--ink-100); background: white; }
+.diff-block__icon { width: 44px; height: 44px; border-radius: var(--radius-md); background: var(--green-tint); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+.diff-block__title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: .975rem; color: var(--ink-900); margin-bottom: 8px; }
+.diff-block__desc { font-size: .85rem; line-height: 1.65; color: var(--ink-500); }
+
+.pos-diagram { background: white; border-radius: var(--radius-2xl); border: 1px solid var(--ink-100); box-shadow: var(--shadow-md); padding: 48px; display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
+.pos-node { border-radius: var(--radius-lg); padding: 20px 28px; text-align: center; border: 1px solid var(--ink-100); min-width: 160px; background: var(--ink-050); }
+.pos-node–bountip { background: var(--green); border-color: var(--green-dark); box-shadow: 0 8px 32px rgba(45,184,75,.30); transform: scale(1.06); }
+.pos-node__label { font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-300); margin-bottom: 8px; }
+.pos-node–bountip .pos-node__label { color: rgba(255,255,white,.65); }
+.pos-node__name { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1rem; color: var(--ink-900); }
 .pos-node–bountip .pos-node__name { color: white; }
 
-/* CTA */
-.cta-section {
-background: var(--dark-bg); padding: 120px 0; text-align: center;
-position: relative; overflow: hidden;
-}
-.cta-section::before {
-content: ''; position: absolute; inset: 0;
-background: radial-gradient(ellipse 70% 80% at 50% 50%, rgba(45,184,75,.15) 0%, transparent 65%);
-pointer-events: none;
-}
+.cta-section { background: var(--dark-bg); padding: 120px 0; text-align: center; position: relative; overflow: hidden; }
+.cta-section::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 70% 80% at 50% 50%, rgba(45,184,75,.15) 0%, transparent 65%); pointer-events: none; }
 .cta-section__inner { position: relative; z-index: 1; }
-.cta-section__headline {
-font-family: 'Syne', sans-serif;
-font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 800;
-color: white; letter-spacing: -.04em; line-height: 1.1;
-max-width: 22ch; margin: 0 auto 20px;
-}
+.cta-section__headline { font-family: 'Syne', sans-serif; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 800; color: white; letter-spacing: -.04em; line-height: 1.1; max-width: 22ch; margin: 0 auto 20px; }
 .cta-section__headline em { font-style: normal; color: var(--mint); }
-.cta-section__sub { font-size: 1.05rem; line-height: 1.65; color: rgba(255,255,255,.5); max-width: 50ch; margin: 0 auto 40px; }
+.cta-section__sub { font-size: 1.05rem; line-height: 1.65; color: rgba(255,255,white,.5); max-width: 50ch; margin: 0 auto 40px; }
 .cta-section__actions { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
 
-/* SECTION HEADER */
 .section-header { margin-bottom: 52px; }
 .section-header–centred { text-align: center; }
 .section-header__sub { font-size: 1rem; line-height: 1.7; color: var(--ink-500); max-width: 56ch; margin-top: 14px; }
 .section-header–centred .section-header__sub { margin-left: auto; margin-right: auto; }
 
-/* RESPONSIVE */
+.arrow { display: inline-block; transition: transform var(--transition); }
+
 @media (max-width: 900px) {
-.hero__grid, .grid-2, .segment-cards { grid-template-columns: 1fr; gap: 40px; }
+.hero__grid, .grid-2, .module-panel.active { grid-template-columns: 1fr; gap: 40px; }
+.grid-3, .segment-cards { grid-template-columns: 1fr 1fr; }
 .footer__grid { grid-template-columns: 1fr 1fr; }
+.steps { gap: 40px; }
+.steps::before { display: none; }
 }
 @media (max-width: 600px) {
 .container { padding: 0 18px; }
 .section { padding: 56px 0; }
+.grid-3, .segment-cards { grid-template-columns: 1fr; }
 .hero__ctas, .cta-section__actions { flex-direction: column; align-items: stretch; }
 .btn–primary-lg, .btn–ghost { width: 100%; justify-content: center; }
 .hero__trust { gap: 16px; flex-wrap: wrap; }
 .footer__grid { grid-template-columns: 1fr; }
 .pos-diagram { flex-direction: column; padding: 24px 16px; }
-.segment-cards { grid-template-columns: 1fr; }
+.comp-table { font-size: .75rem; }
+.comp-table th, .comp-table td { padding: 10px 12px; }
 }
-
 </style>
 </head>
 <body>
@@ -359,12 +258,12 @@ max-width: 22ch; margin: 0 auto 20px;
  <div class="hero__trust-number">₦5.2B+</div>
  <div class="hero__trust-label">Sales Processed</div>
  </div>
- <div style="width:1px;height:36px;background:rgba(255,255,255,.1);"></div>
+ <div style="width:1px;height:36px;background:rgba(255,255,white,.1);"></div>
  <div>
  <div class="hero__trust-number">50+</div>
  <div class="hero__trust-label">Restaurants</div>
  </div>
- <div style="width:1px;height:36px;background:rgba(255,255,255,.1);"></div>
+ <div style="width:1px;height:36px;background:rgba(255,255,white,.1);"></div>
  <div>
  <div class="hero__trust-number">388K+</div>
  <div class="hero__trust-label">Orders Tracked</div>
@@ -374,7 +273,7 @@ max-width: 22ch; margin: 0 auto 20px;
  </div>
 </section>
 
-<!-- SOLUTIONS (NOW PROMINENT) -->
+<!-- SOLUTIONS -->
 <section class="solutions-hero">
  <div class="container solutions-hero__inner">
  <div class="t-eyebrow t-eyebrow–light" style="margin-bottom:16px;">For Every Stage</div>
@@ -424,29 +323,251 @@ max-width: 22ch; margin: 0 auto 20px;
  </div>
 </section>
 
-<!-- POSITIONING DIAGRAM -->
+<!-- MODULES -->
+<section class="section">
+ <div class="container">
+ <div class="section-header">
+ <div class="t-eyebrow" style="margin-bottom:14px;">The Bountip Platform</div>
+ <h2 class="t-h2">Every Part of Your Operation.<br>One System.</h2>
+ <p class="section-header__sub">From the stockroom to the supplier invoice to the boardroom — Bountip gives you the operational control your POS was never built to provide.</p>
+ </div>
+ 
+ <div class="module-tabs">
+ <div class="module-tab active" onclick="showModule('inventory')"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><rect x="1.5" y="1.5" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M4.5 7.5h6M7.5 4.5v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Inventory</div>
+ <div class="module-tab" onclick="showModule('costing')"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><circle cx="7.5" cy="7.5" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 4.5v3l2 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Menu Costing</div>
+ <div class="module-tab" onclick="showModule('procurement')"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2 3h11l-1.5 6H3.5L2 3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="5.5" cy="12" r="1" stroke="currentColor" stroke-width="1.5"/><circle cx="10.5" cy="12" r="1" stroke="currentColor" stroke-width="1.5"/></svg>Procurement</div>
+ <div class="module-tab" onclick="showModule('analytics')"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2 13h11M4 10V6M7.5 10V3M11 10V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>Analytics</div>
+ <div class="module-tab" onclick="showModule('multilocation')"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><circle cx="7.5" cy="5.5" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 8C4.5 8 2 9.5 2 11.5h11C13 9.5 10.5 8 7.5 8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Multi-Location</div>
+ </div>
+
+ <!-- INVENTORY -->
+ <div class="module-panel active" id="panel-inventory">
+ <div>
+ <div class="t-eyebrow" style="margin-bottom:12px;">Inventory Management</div>
+ <h3 class="t-h2" style="font-size:1.7rem;">Know Exactly What You Have.<br>Before You Run Out.</h3>
+ <p class="t-body" style="margin-top:14px;">Real-time stock levels by ingredient, location, and unit. Automated depletion as sales happen. Variance reports that show you the gap between what should be used and what actually was.</p>
+ <div class="feature-list">
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 9h14M2 5h14M2 13h8" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Live stock levels — no manual counts</div><div class="feature-item__desc">Inventory updates automatically as orders are processed through your POS.</div></div></div>
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 15l4-4 3 3 5-7" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Variance alerts: theoretical vs. actual usage</div><div class="feature-item__desc">Flag discrepancies before they become expensive patterns.</div></div></div>
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="#2DB84B" stroke-width="1.5"/><path d="M9 5v4l2.5 2" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Waste logging with root-cause tracking</div><div class="feature-item__desc">Log waste by station, shift, and category — and see where it is coming from.</div></div></div>
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="4" width="14" height="11" rx="2" stroke="#2DB84B" stroke-width="1.5"/><path d="M6 8h6M6 11h4" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/><path d="M6 4V3" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/><path d="M12 4V3" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Offline mode — works without internet</div><div class="feature-item__desc">Critical for markets with unreliable connectivity. Data syncs when reconnected.</div></div></div>
+ </div>
+ <div style="margin-top:28px;"><a class="btn btn–primary" href="#">Explore Inventory Module <span class="arrow">→</span></a></div>
+ </div>
+ <div class="module-screen">
+ <div class="module-screen__header">
+ <div class="module-screen__title">Inventory — Abuja Central</div>
+ <span class="module-screen__badge badge–live">Live</span>
+ </div>
+ <div class="module-screen__body">
+ <div class="bar-chart">
+ <div class="bar-row"><span class="bar-label">Chicken Breast</span><div class="bar-track"><div class="bar-fill bar-fill–red" style="width:28%"></div></div><span class="bar-value" style="color:#F87171">28%</span></div>
+ <div class="bar-row"><span class="bar-label">Tomato Paste</span><div class="bar-track"><div class="bar-fill bar-fill–amber" style="width:55%"></div></div><span class="bar-value" style="color:var(--amber)">55%</span></div>
+ <div class="bar-row"><span class="bar-label">Jasmine Rice</span><div class="bar-track"><div class="bar-fill bar-fill–green" style="width:82%"></div></div><span class="bar-value" style="color:var(--green)">82%</span></div>
+ <div class="bar-row"><span class="bar-label">Palm Oil</span><div class="bar-track"><div class="bar-fill bar-fill–green" style="width:91%"></div></div><span class="bar-value" style="color:var(--green)">91%</span></div>
+ <div class="bar-row"><span class="bar-label">Plantain</span><div class="bar-track"><div class="bar-fill bar-fill–amber" style="width:43%"></div></div><span class="bar-value" style="color:var(--amber)">43%</span></div>
+ <div class="bar-row"><span class="bar-label">Pepper Mix</span><div class="bar-track"><div class="bar-fill bar-fill–green" style="width:77%"></div></div><span class="bar-value" style="color:var(--green)">77%</span></div>
+ </div>
+ <div class="mini-stats">
+ <div class="mini-stat"><div class="mini-stat__val" style="color:#F87171">2</div><div class="mini-stat__lbl">Low Stock</div></div>
+ <div class="mini-stat"><div class="mini-stat__val" style="color:var(--amber)">−14%</div><div class="mini-stat__lbl">Variance</div></div>
+ <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">98%</div><div class="mini-stat__lbl">Accuracy</div></div>
+ </div>
+ </div>
+ </div>
+ </div>
+
+ <!-- COSTING -->
+ <div class="module-panel" id="panel-costing">
+ <div>
+ <div class="t-eyebrow" style="margin-bottom:12px;">Menu Engineering & Costing</div>
+ <h3 class="t-h2" style="font-size:1.7rem;">Know the True Margin<br>on Every Dish.</h3>
+ <p class="t-body" style="margin-top:14px;">Bountip calculates the real cost of every recipe at the ingredient level. When supplier prices change, your dish margins update automatically. No more guessing which items are profitable.</p>
+ <div class="feature-list">
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 14l5-10 5 10M6.5 10h5" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Ingredient-level recipe costing</div><div class="feature-item__desc">Every dish broken down to raw ingredient cost, yield loss, and portion size.</div></div></div>
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9l4 4 8-8" stroke="#2DB84B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Auto-updates when supplier prices change</div><div class="feature-item__desc">Every recipe margin recalculates the moment a supplier price is updated.</div></div></div>
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="3" width="14" height="12" rx="2" stroke="#2DB84B" stroke-width="1.5"/><path d="M6 7h6M6 10h4" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">What-if scenario pricing</div><div class="feature-item__desc">Simulate price changes or recipe substitutions before committing.</div></div></div>
+ </div>
+ <div style="margin-top:28px;"><a class="btn btn–primary" href="#">Explore Menu Costing <span class="arrow">→</span></a></div>
+ </div>
+ <div class="module-screen">
+ <div class="module-screen__header">
+ <div class="module-screen__title">Recipe Card — Jollof Rice (Full)</div>
+ <span class="module-screen__badge badge–warn">Margin: 54%</span>
+ </div>
+ <div class="module-screen__body">
+ <div class="bar-chart">
+ <div class="bar-row"><span class="bar-label">Long-grain Rice</span><div class="bar-track"><div class="bar-fill bar-fill–green" style="width:40%"></div></div><span class="bar-value">₦320</span></div>
+ <div class="bar-row"><span class="bar-label">Tomato Base</span><div class="bar-track"><div class="bar-fill bar-fill–green" style="width:22%"></div></div><span class="bar-value">₦180</span></div>
+ <div class="bar-row"><span class="bar-label">Chicken Stock</span><div class="bar-track"><div class="bar-fill bar-fill–amber" style="width:30%"></div></div><span class="bar-value">₦240</span></div>
+ <div class="bar-row"><span class="bar-label">Palm Oil</span><div class="bar-track"><div class="bar-fill bar-fill–green" style="width:12%"></div></div><span class="bar-value">₦95</span></div>
+ <div class="bar-row"><span class="bar-label">Spice Mix</span><div class="bar-track"><div class="bar-fill bar-fill–green" style="width:9%"></div></div><span class="bar-value">₦75</span></div>
+ </div>
+ <div class="mini-stats" style="margin-top:16px;">
+ <div class="mini-stat"><div class="mini-stat__val">₦910</div><div class="mini-stat__lbl">Total Cost</div></div>
+ <div class="mini-stat"><div class="mini-stat__val">₦2,000</div><div class="mini-stat__lbl">Sell Price</div></div>
+ <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">54%</div><div class="mini-stat__lbl">Margin</div></div>
+ </div>
+ </div>
+ </div>
+ </div>
+
+ <!-- PROCUREMENT -->
+ <div class="module-panel" id="panel-procurement">
+ <div>
+ <div class="t-eyebrow" style="margin-bottom:12px;">Procurement & Supply Chain</div>
+ <h3 class="t-h2" style="font-size:1.7rem;">Control What You Buy.<br>Catch Price Creep Early.</h3>
+ <p class="t-body" style="margin-top:14px;">Every purchase order, every supplier price, every delivery — tracked in one place. When a supplier raises their price, Bountip flags it before it quietly erodes your food cost.</p>
+ <div class="feature-list">
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 5h12l-1.5 7H4.5L3 5z" stroke="#2DB84B" stroke-width="1.5"/><circle cx="6.5" cy="14.5" r="1.5" stroke="#2DB84B" stroke-width="1.3"/><circle cx="11.5" cy="14.5" r="1.5" stroke="#2DB84B" stroke-width="1.3"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Purchase order creation and approval workflows</div><div class="feature-item__desc">Create, approve, and track POs without leaving the platform.</div></div></div>
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 3v12M3 9h12" stroke="#2DB84B" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Supplier price change alerts</div><div class="feature-item__desc">Instant notification when any supplier price deviates from your agreed rate.</div></div></div>
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="2" width="14" height="14" rx="3" stroke="#2DB84B" stroke-width="1.5"/><path d="M6 9l2 2 4-4" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Invoice reconciliation</div><div class="feature-item__desc">Match every delivery against the original purchase order and flag discrepancies automatically.</div></div></div>
+ </div>
+ <div style="margin-top:28px;"><a class="btn btn–primary" href="#">Explore Procurement <span class="arrow">→</span></a></div>
+ </div>
+ <div class="module-screen">
+ <div class="module-screen__header">
+ <div class="module-screen__title">Supplier Comparison — Chicken Breast</div>
+ <span class="module-screen__badge badge–warn">Price Alert</span>
+ </div>
+ <div class="module-screen__body">
+ <div class="bar-chart">
+ <div class="bar-row"><span class="bar-label">FreshFarm Ltd</span><div class="bar-track"><div class="bar-fill bar-fill–green" style="width:62%"></div></div><span class="bar-value">₦1,850/kg</span></div>
+ <div class="bar-row"><span class="bar-label">Lagos Meats</span><div class="bar-track"><div class="bar-fill bar-fill–amber" style="width:74%"></div></div><span class="bar-value">₦2,100/kg</span></div>
+ <div class="bar-row"><span class="bar-label">NaijaPro</span><div class="bar-track"><div class="bar-fill bar-fill–red" style="width:88%"></div></div><span class="bar-value" style="color:#F87171">₦2,450/kg ↑</span></div>
+ </div>
+ <div class="mini-stats" style="margin-top:16px;">
+ <div class="mini-stat"><div class="mini-stat__val">3</div><div class="mini-stat__lbl">Suppliers</div></div>
+ <div class="mini-stat"><div class="mini-stat__val" style="color:#F87171">+24%</div><div class="mini-stat__lbl">Price Delta</div></div>
+ <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">₦600</div><div class="mini-stat__lbl">Saveable/kg</div></div>
+ </div>
+ </div>
+ </div>
+ </div>
+
+ <!-- ANALYTICS -->
+ <div class="module-panel" id="panel-analytics">
+ <div>
+ <div class="t-eyebrow" style="margin-bottom:12px;">Analytics & Forecasting</div>
+ <h3 class="t-h2" style="font-size:1.7rem;">Your Food Cost. Live.<br>Not at Month-End.</h3>
+ <p class="t-body" style="margin-top:14px;">Bountip turns operational data into decisions — daily food cost %, waste trends, demand forecasts, and location benchmarks. The numbers you need, when you still have time to act.</p>
+ <div class="feature-list">
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 15h14M4 11V7M7.5 11V4M11 11V6M14.5 11V9" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Live food cost % by day, week, and month</div><div class="feature-item__desc">No more waiting for month-end to discover a cost problem.</div></div></div>
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 12l4-5 3 3 4-6 4 3" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Demand forecasting by daypart</div><div class="feature-item__desc">Forecast demand by time of day, day of week, and seasonality to reduce over-production.</div></div></div>
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="#2DB84B" stroke-width="1.5"/><path d="M9 5v4l3 1.5" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Cross-location performance benchmarking</div><div class="feature-item__desc">See which sites are performing and which are outliers — at a glance.</div></div></div>
+ </div>
+ <div style="margin-top:28px;"><a class="btn btn–primary" href="#">Explore Analytics <span class="arrow">→</span></a></div>
+ </div>
+ <div class="module-screen">
+ <div class="module-screen__header">
+ <div class="module-screen__title">Food Cost Trend — Last 30 Days</div>
+ <span class="module-screen__badge badge–live">Real-time</span>
+ </div>
+ <div class="module-screen__body">
+ <div class="mini-stats">
+ <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">31.4%</div><div class="mini-stat__lbl">Current</div></div>
+ <div class="mini-stat"><div class="mini-stat__val">35.2%</div><div class="mini-stat__lbl">Last Month</div></div>
+ <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">−3.8%</div><div class="mini-stat__lbl">Improvement</div></div>
+ </div>
+ </div>
+ </div>
+ </div>
+
+ <!-- MULTI-LOCATION -->
+ <div class="module-panel" id="panel-multilocation">
+ <div>
+ <div class="t-eyebrow" style="margin-bottom:12px;">Multi-Location Control</div>
+ <h3 class="t-h2" style="font-size:1.7rem;">1 Location or 20 —<br>Same Level of Control.</h3>
+ <p class="t-body" style="margin-top:14px;">As you scale, inconsistency becomes the enemy. Bountip lets you push standard recipes, monitor every site's performance, and spot the outliers — from one dashboard.</p>
+ <div class="feature-list">
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="5" cy="5" r="2.5" stroke="#2DB84B" stroke-width="1.5"/><circle cx="13" cy="5" r="2.5" stroke="#2DB84B" stroke-width="1.5"/><circle cx="9" cy="13" r="2.5" stroke="#2DB84B" stroke-width="1.5"/><path d="M5 7.5V10a4 4 0 004 3M13 7.5V10a4 4 0 01-4 3" stroke="#2DB84B" stroke-width="1.5"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Consolidated view across all locations</div><div class="feature-item__desc">One login, every site — food cost, waste, variance, and procurement in a single view.</div></div></div>
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2L3 6v9h12V6L9 2z" stroke="#2DB84B" stroke-width="1.5" stroke-linejoin="round"/><path d="M7 11h4" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Centralised recipe master — push to all sites</div><div class="feature-item__desc">Update a recipe at HQ and it propagates to every location instantly.</div></div></div>
+ <div class="feature-item"><div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9l4 4 8-8" stroke="#2DB84B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="feature-item__text"><div class="feature-item__title">Role-based access — HQ to kitchen staff</div><div class="feature-item__desc">Granular permissions so every team member sees exactly what they need.</div></div></div>
+ </div>
+ <div style="margin-top:28px;"><a class="btn btn–primary" href="#">Explore Multi-Location <span class="arrow">→</span></a></div>
+ </div>
+ <div class="module-screen">
+ <div class="module-screen__header">
+ <div class="module-screen__title">Location Benchmarks — All Sites</div>
+ <span class="module-screen__badge badge–live">5 Locations</span>
+ </div>
+ <div class="module-screen__body">
+ <div class="bar-chart">
+ <div class="bar-row"><span class="bar-label">Lagos Victoria</span><div class="bar-track"><div class="bar-fill bar-fill–green" style="width:63%"></div></div><span class="bar-value" style="color:var(--green)">31.4%</span></div>
+ <div class="bar-row"><span class="bar-label">Abuja Central</span><div class="bar-track"><div class="bar-fill bar-fill–green" style="width:67%"></div></div><span class="bar-value">33.8%</span></div>
+ <div class="bar-row"><span class="bar-label">PH Harbour</span><div class="bar-track"><div class="bar-fill bar-fill–amber" style="width:74%"></div></div><span class="bar-value" style="color:var(--amber)">36.9%</span></div>
+ <div class="bar-row"><span class="bar-label">Ikeja Branch</span><div class="bar-track"><div class="bar-fill bar-fill–green" style="width:61%"></div></div><span class="bar-value" style="color:var(--green)">30.8%</span></div>
+ <div class="bar-row"><span class="bar-label">Lekki Phase 1</span><div class="bar-track"><div class="bar-fill bar-fill–red" style="width:82%"></div></div><span class="bar-value" style="color:#F87171">41.2%</span></div>
+ </div>
+ <div class="mini-stats" style="margin-top:16px;">
+ <div class="mini-stat"><div class="mini-stat__val">34.8%</div><div class="mini-stat__lbl">Group Avg</div></div>
+ <div class="mini-stat"><div class="mini-stat__val" style="color:#F87171">Lekki</div><div class="mini-stat__lbl">Needs Review</div></div>
+ <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">Ikeja</div><div class="mini-stat__lbl">Best Site</div></div>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section section–tinted">
+ <div class="container">
+ <div class="section-header section-header–centred"><div class="t-eyebrow" style="margin-bottom:14px;">Getting Started</div>
+ <h2 class="t-h2">Up and Running in Days. Not Months.</h2>
+ <p class="section-header__sub">Bountip is modular. Start with one module. Add more as you scale. Build at your pace.</p>
+ </div>
+ <div class="steps">
+ <div class="step">
+ <div class="step__num">1</div>
+ <h3 class="step__title">Connect</h3>
+ <p class="step__desc">Link your POS, upload your recipes, and add your suppliers. Bountip pulls in your sales data and starts building your cost picture immediately.</p>
+ <p class="step__compat">Compatible with Toast, Square, Moniepoint, and any POS with an API.</p>
+ </div>
+ <div class="step">
+ <div class="step__num">2</div>
+ <h3 class="step__title">Track</h3>
+ <p class="step__desc">From day one, every sale depletes your stock, every purchase updates your cost, and every variance gets flagged. Your food cost becomes a live number.</p>
+ </div>
+ <div class="step">
+ <div class="step__num">3</div>
+ <h3 class="step__title">Optimise</h3>
+ <p class="step__desc">Identify which dishes drain margin. Catch which locations overspend. Adjust procurement before costs spiral. Decide on what is actually happening — today.</p>
+ </div>
+ </div>
+ </div>
+</section>
+
+<!-- POSITIONING -->
 <section class="section section–tinted">
  <div class="container">
  <div class="section-header section-header–centred">
  <div class="t-eyebrow" style="margin-bottom:14px;">Where Bountip Sits</div>
  <h2 class="t-h2">The Missing Layer Between<br>Your POS and Your Profit</h2>
- <p class="section-header__sub">Your POS handles transactions. Your accountant handles the books. Bountip owns the operational middle.</p>
+ <p class="section-header__sub">Your POS handles transactions. Bountip owns the operational middle.</p>
  </div>
  <div class="pos-diagram">
- <div class="pos-node">
- <div class="pos-node__label">Transaction Layer</div>
- <div class="pos-node__name">POS Systems</div>
- </div>
+ <div class="pos-node"><div class="pos-node__label">Transaction Layer</div><div class="pos-node__name">POS Systems</div></div>
  <div style="color:var(--ink-100);font-size:1.5rem;align-self:center;">→</div>
- <div class="pos-node pos-node–bountip">
- <div class="pos-node__label">Operational Layer</div>
- <div class="pos-node__name">Bountip</div>
- </div>
+ <div class="pos-node pos-node–bountip"><div class="pos-node__label">Operational Layer</div><div class="pos-node__name">Bountip</div></div>
  <div style="color:var(--ink-100);font-size:1.5rem;align-self:center;">→</div>
- <div class="pos-node">
- <div class="pos-node__label">Financial Layer</div>
- <div class="pos-node__name">ERP / Finance</div>
- </div>
+ <div class="pos-node"><div class="pos-node__label">Financial Layer</div><div class="pos-node__name">ERP / Finance</div></div>
  </div>
  </div>
 </section>
@@ -474,41 +595,33 @@ max-width: 22ch; margin: 0 auto 20px;
  </div>
  <p class="footer__tagline">The operational brain of your restaurant. Inventory, costing, procurement, and analytics in one system.</p>
  </div>
- <div>
- <div class="footer__col-title">Product</div>
+ <div><div class="footer__col-title">Product</div>
  <div class="footer__links">
- <a href="#" class="footer__link">Inventory</a>
- <a href="#" class="footer__link">Menu Costing</a>
- <a href="#" class="footer__link">Procurement</a>
- <a href="#" class="footer__link">Analytics</a>
+ <a href="#" class="footer__link">Inventory</a><a href="#" class="footer__link">Menu Costing</a><a href="#" class="footer__link">Procurement</a><a href="#" class="footer__link">Analytics</a></div>
  </div>
- </div>
- <div>
- <div class="footer__col-title">Solutions</div>
+ <div><div class="footer__col-title">Solutions</div>
  <div class="footer__links">
- <a href="#" class="footer__link">Independent Restaurants</a>
- <a href="#" class="footer__link">Multi-Location</a>
- <a href="#" class="footer__link">Enterprise</a>
+ <a href="#" class="footer__link">Independent</a><a href="#" class="footer__link">Multi-Location</a><a href="#" class="footer__link">Enterprise</a></div>
  </div>
- </div>
- <div>
- <div class="footer__col-title">Company</div>
+ <div><div class="footer__col-title">Company</div>
  <div class="footer__links">
- <a href="#" class="footer__link">About</a>
- <a href="#" class="footer__link">Blog</a>
- <a href="#" class="footer__link">Contact</a>
- <a href="#" class="footer__link">Privacy</a>
+ <a href="#" class="footer__link">About</a><a href="#" class="footer__link">Blog</a><a href="#" class="footer__link">Contact</a><a href="#" class="footer__link">Privacy</a></div>
  </div>
  </div>
- </div>
- <div style="border-top:1px solid rgba(255,255,255,.07);padding-top:24px;display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:rgba(255,255,255,.25);">
+ <div style="border-top:1px solid rgba(255,255,white,.07);padding-top:24px;display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:rgba(255,255,white,.25);">
  <span>&copy; 2025 Bountip Ltd. All rights reserved.</span>
  </div>
  </div>
 </footer>
 
 <script>
-// Nav scroll effect
+function showModule(name) {
+ document.querySelectorAll('.module-panel').forEach(p => p.classList.remove('active'));
+ document.querySelectorAll('.module-tab').forEach(t => t.classList.remove('active'));
+ document.getElementById('panel-' + name).classList.add('active');
+ event.target.classList.add('active');
+}
+
 window.addEventListener('scroll', () => {
  const nav = document.getElementById('nav');
  if (window.scrollY > 10) {
