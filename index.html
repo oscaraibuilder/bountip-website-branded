@@ -20,33 +20,33 @@ button { cursor: pointer; font-family: inherit; border: none; background: none; 
 
 /* ─── TOKENS ─────────────────────────────────────────── */
 :root {
-–green: #2DB84B;
-–green-dark: #1E9438;
-–green-deep: #0D6E30;
-–green-tint: #E8F8ED;
-–amber: #F5A623;
-–mint: #00E5A0;
-–ink-900: #1A1A1A;
-–ink-700: #2D2D2D;
-–ink-500: #5A6B61;
-–ink-300: #96ADA0;
-–ink-100: #D5E5DC;
-–ink-050: #EEF6F1;
-–dark-bg: #0A1A0F;
-–dark-mid: #0F2318;
-–dark-card: #162B1E;
-–white: #FFFFFF;
-–canvas: #F8FAF9;
-–radius-sm: 6px;
-–radius-md: 10px;
-–radius-lg: 14px;
-–radius-xl: 20px;
-–radius-2xl: 28px;
-–shadow-sm: 0 1px 4px rgba(10,26,15,.07);
-–shadow-md: 0 4px 16px rgba(10,26,15,.10);
-–shadow-lg: 0 12px 40px rgba(10,26,15,.13);
-–shadow-xl: 0 24px 64px rgba(10,26,15,.18);
-–transition: 240ms cubic-bezier(.4,0,.2,1);
+--green: #2DB84B;
+--green-dark: #1E9438;
+--green-deep: #0D6E30;
+--green-tint: #E8F8ED;
+--amber: #F5A623;
+--mint: #00E5A0;
+--ink-900: #1A1A1A;
+--ink-700: #2D2D2D;
+--ink-500: #5A6B61;
+--ink-300: #96ADA0;
+--ink-100: #D5E5DC;
+--ink-050: #EEF6F1;
+--dark-bg: #0A1A0F;
+--dark-mid: #0F2318;
+--dark-card: #162B1E;
+--white: #FFFFFF;
+--canvas: #F8FAF9;
+--radius-sm: 6px;
+--radius-md: 10px;
+--radius-lg: 14px;
+--radius-xl: 20px;
+--radius-2xl: 28px;
+--shadow-sm: 0 1px 4px rgba(10,26,15,.07);
+--shadow-md: 0 4px 16px rgba(10,26,15,.10);
+--shadow-lg: 0 12px 40px rgba(10,26,15,.13);
+--shadow-xl: 0 24px 64px rgba(10,26,15,.18);
+--transition: 240ms cubic-bezier(.4,0,.2,1);
 }
 
 /* ─── TYPOGRAPHY ─────────────────────────────────────── */
@@ -56,9 +56,9 @@ font-size: clamp(2.6rem, 5.5vw, 4.6rem);
 font-weight: 800;
 line-height: 1.04;
 letter-spacing: -.04em;
-color: var(–white);
+color: var(--white);
 }
-.t-display em { font-style: normal; color: var(–mint); }
+.t-display em { font-style: normal; color: var(--mint); }
 
 .t-h2 {
 font-family: 'Syne', sans-serif;
@@ -66,7 +66,7 @@ font-size: clamp(1.8rem, 3vw, 2.7rem);
 font-weight: 700;
 line-height: 1.15;
 letter-spacing: -.03em;
-color: var(–ink-900);
+color: var(--ink-900);
 }
 .t-h3 {
 font-family: 'Syne', sans-serif;
@@ -74,18 +74,18 @@ font-size: 1.25rem;
 font-weight: 700;
 line-height: 1.25;
 letter-spacing: -.015em;
-color: var(–ink-900);
+color: var(--ink-900);
 }
 .t-eyebrow {
 font-size: .72rem;
 font-weight: 700;
 letter-spacing: .14em;
 text-transform: uppercase;
-color: var(–green);
+color: var(--green);
 }
-.t-eyebrow–light { color: var(–mint); }
+.t-eyebrow–light { color: var(--mint); }
 
-.t-body { font-size: 1rem; line-height: 1.7; color: var(–ink-500); }
+.t-body { font-size: 1rem; line-height: 1.7; color: var(--ink-500); }
 .t-body–lg { font-size: 1.1rem; line-height: 1.65; color: rgba(255,255,255,.6); }
 .t-mono { font-family: 'DM Mono', monospace; }
 
@@ -93,60 +93,49 @@ color: var(–green);
 .container { max-width: 1152px; margin: 0 auto; padding: 0 28px; }
 .section { padding: 100px 0; }
 .section–tighter { padding: 72px 0; }
-.section–dark { background: var(–dark-bg); }
-.section–tinted { background: var(–ink-050); }
+.section–dark { background: var(--dark-bg); }
+.section–tinted { background: var(--ink-050); }
 
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 
 /* ─── BUTTONS ────────────────────────────────────────── */
 .btn {
 display: inline-flex; align-items: center; gap: 8px;
-font-weight: 600; font-size: .95rem; border-radius: var(–radius-md);
-padding: 13px 26px; transition: all var(–transition); white-space: nowrap;
+font-weight: 600; font-size: .95rem; border-radius: var(--radius-md);
+padding: 13px 26px; transition: all var(--transition); white-space: nowrap;
 }
 .btn–primary {
-background: var(–green); color: white;
+background: var(--green); color: white;
 box-shadow: 0 2px 10px rgba(45,184,75,.35);
 }
 .btn–primary:hover {
-background: var(–green-dark);
+background: var(--green-dark);
 box-shadow: 0 4px 20px rgba(45,184,75,.45);
 transform: translateY(-1px);
 }
 .btn–primary-lg {
-background: var(–green); color: white;
-font-size: 1.05rem; padding: 16px 32px; border-radius: var(–radius-lg);
+background: var(--green); color: white;
+font-size: 1.05rem; padding: 16px 32px; border-radius: var(--radius-lg);
 box-shadow: 0 4px 20px rgba(45,184,75,.40);
 }
 .btn–primary-lg:hover {
-background: var(–green-dark);
-box-shadow: 0 6px 28px rgba(45,184,75,.50);transform: translateY(-2px);
+background: var(--green-dark);
+box-shadow: 0 6px 28px rgba(45,184,75,.50);
+transform: translateY(-2px);
 }
 .btn–ghost {
 background: rgba(255,255,255,.08); color: white;
 border: 1.5px solid rgba(255,255,255,.20);
 backdrop-filter: blur(6px);
-font-size: 1.05rem; padding: 15px 30px; border-radius: var(–radius-lg);
+font-size: 1.05rem; padding: 15px 30px; border-radius: var(--radius-lg);
 }
 .btn–ghost:hover { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.35); }
 .btn–outline {
-background: transparent; color: var(–green);
-border: 1.5px solid var(–green); font-size: .95rem; padding: 12px 24px;
+background: transparent; color: var(--green);
+border: 1.5px solid var(--green); font-size: .95rem; padding: 12px 24px;
 }
-.btn–outline:hover { background: var(–green-tint); }
-.btn–text {
-background: transparent; color: var(–green); padding: 0;
-font-weight: 600; font-size: .9rem;
-display: inline-flex; align-items: center; gap: 6px;
-}
-.btn–text:hover .arrow { transform: translateX(4px); }
-.arrow { display: inline-block; transition: transform var(–transition); }
-
-/* ─── SVG ICONS ──────────────────────────────────────── */
-/* All icons are inline SVG — no emoji, no external deps */
-.icon { flex-shrink: 0; }
+.btn–outline:hover { background: var(--green-tint); }
 
 /* ─── NAVIGATION ─────────────────────────────────────── */
 .nav {
@@ -154,10 +143,10 @@ position: fixed; top: 0; left: 0; right: 0; z-index: 200;
 height: 66px; display: flex; align-items: center;
 background: rgba(248,250,249,.92);
 backdrop-filter: blur(16px) saturate(1.5);
-border-bottom: 1px solid var(–ink-100);
-transition: box-shadow var(–transition);
+border-bottom: 1px solid var(--ink-100);
+transition: box-shadow var(--transition);
 }
-.nav.scrolled { box-shadow: var(–shadow-md); }
+.nav.scrolled { box-shadow: var(--shadow-md); }
 .nav__inner {
 max-width: 1152px; margin: 0 auto; padding: 0 28px;
 width: 100%; display: flex; align-items: center; justify-content: space-between;
@@ -170,52 +159,34 @@ width: 36px; height: 36px;
 }
 .nav__logo-text {
 font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 800;
-color: var(–ink-700); letter-spacing: -.02em;
-}
-.nav__links {
-display: flex; align-items: center; gap: 2px;
-}
-.nav__link {
-font-size: .875rem; font-weight: 500; color: var(–ink-500);
-padding: 8px 14px; border-radius: var(–radius-sm);
-transition: all var(–transition); cursor: pointer;
-display: flex; align-items: center; gap: 4px;
-}
-.nav__link:hover { color: var(–ink-900); background: var(–ink-050); }
-.nav__caret {
-width: 12px; height: 12px; opacity: .5;
-transition: transform var(–transition);
+color: var(--ink-700); letter-spacing: -.02em;
 }
 .nav__actions { display: flex; align-items: center; gap: 12px; }
-.nav__login { font-size: .875rem; font-weight: 500; color: var(–ink-500); transition: color var(–transition); }
-.nav__login:hover { color: var(–ink-900); }
+.nav__login { font-size: .875rem; font-weight: 500; color: var(--ink-500); }
 
-/* ─── PAGE TABS ──────────────────────────────────────── */
-.page-tabs {
-display: flex; gap: 0; border-bottom: 2px solid var(–ink-100);
-margin-bottom: 0; background: white; position: sticky; top: 66px; z-index: 100;
+/* ─── FOOTER ─────────────────────────────────────────── */
+.footer {
+background: var(--ink-900); padding: 64px 0 32px;
 }
-.page-tab {
-padding: 14px 28px; font-size: .875rem; font-weight: 600;
-color: var(–ink-300); cursor: pointer; border-bottom: 2px solid transparent;
-margin-bottom: -2px; transition: all var(–transition);
-}
-.page-tab.active { color: var(–green); border-bottom-color: var(–green); }
-.page-tab:hover:not(.active) { color: var(–ink-700); }
+.footer__grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 56px; }
+.footer__brand {}
+.footer__logo { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.footer__logo-text { font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 800; color: white; }
+.footer__tagline { font-size: .875rem; color: rgba(255,255,255,.35); line-height: 1.6; max-width: 28ch; }
+.footer__col-title { font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.25); margin-bottom: 16px; }
+.footer__links { display: flex; flex-direction: column; gap: 10px; }
+.footer__link { font-size: .875rem; color: rgba(255,255,255,.45); transition: color var(--transition); }
+.footer__link:hover { color: white; }
 
-.page { display: none; }
-.page.active { display: block; }
-
-/* ─── HERO ───────────────────────────────────────────── */
+/* HERO */
 .hero {
-background: var(–dark-bg); padding: 160px 0 100px; position: relative; overflow: hidden;
+background: var(--dark-bg); padding: 160px 0 100px; position: relative; overflow: hidden;
 }
 .hero::before {
 content: ''; position: absolute; inset: 0;
 background:
 radial-gradient(ellipse 70% 55% at 65% 35%, rgba(45,184,75,.13) 0%, transparent 65%),
-radial-gradient(ellipse 40% 35% at 85% 75%, rgba(0,229,160,.05) 0%, transparent 55%),
-radial-gradient(ellipse 30% 40% at 15% 60%, rgba(45,184,75,.06) 0%, transparent 50%);
+radial-gradient(ellipse 40% 35% at 85% 75%, rgba(0,229,160,.05) 0%, transparent 55%);
 pointer-events: none;
 }
 .hero__grid {
@@ -228,312 +199,80 @@ padding: 6px 14px; border-radius: 999px;
 background: rgba(0,229,160,.10); border: 1px solid rgba(0,229,160,.20);
 margin-bottom: 28px;
 }
-.hero__eyebrow-dot {
-width: 7px; height: 7px; border-radius: 50%; background: var(–mint);
-animation: blink 2s ease-in-out infinite;
-}
-@keyframes blink { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(.75)} }.hero__ctas { display: flex; align-items: center; gap: 16px; margin-top: 36px; }
+.hero__ctas { display: flex; align-items: center; gap: 16px; margin-top: 36px; }
 .hero__trust {
 margin-top: 52px; padding-top: 36px;
 border-top: 1px solid rgba(255,255,255,.07);
 display: flex; align-items: center; gap: 40px;
 }
-.hero__trust-item {}
 .hero__trust-number {
 font-family: 'Syne', sans-serif; font-size: 1.7rem; font-weight: 800;
-color: white; letter-spacing: -.03em; line-height: 1;
+color: white; letter-spacing: -.03em;
 }
-.hero__trust-label { font-size: .78rem; color: rgba(255,255,255,.35); margin-top: 3px; font-weight: 500; letter-spacing: .04em; }
-.hero__trust-divider { width: 1px; height: 36px; background: rgba(255,255,255,.1); }
+.hero__trust-label { font-size: .78rem; color: rgba(255,255,255,.35); margin-top: 3px; font-weight: 500; }
 
-/* Dashboard mock */
-.dash-mock {
-background: var(–dark-card);
-border-radius: var(–radius-2xl);
-border: 1px solid rgba(255,255,255,.07);
-overflow: hidden;
-box-shadow: var(–shadow-xl), 0 0 40px rgba(45,184,75,.12);
-}
-.dash-mock__topbar {
-display: flex; align-items: center; justify-content: space-between;
-padding: 16px 20px; border-bottom: 1px solid rgba(255,255,255,.06);
-background: rgba(0,0,0,.2);
-}
-.dash-mock__title {
-font-family: 'Syne', sans-serif; font-size: .85rem; font-weight: 700;
-color: rgba(255,255,255,.8); letter-spacing: -.01em;
-}
-.live-badge {
-display: flex; align-items: center; gap: 6px;
-font-size: .72rem; font-weight: 600; color: var(–mint); letter-spacing: .06em;
-text-transform: uppercase;
-}
-.live-badge__dot {
-width: 6px; height: 6px; border-radius: 50%; background: var(–mint);
-animation: blink 1.6s ease-in-out infinite;
-}
-.dash-mock__kpis {
-display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 16px 20px;
-}
-.kpi {
-background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.06);
-border-radius: var(–radius-md); padding: 14px 16px;
-}
-.kpi__label {
-font-size: .65rem; font-weight: 700; text-transform: uppercase;
-letter-spacing: .1em; color: rgba(255,255,255,.3); margin-bottom: 8px;
-font-family: 'DM Mono', monospace;
-}
-.kpi__value {
-font-family: 'Syne', sans-serif; font-size: 1.5rem; font-weight: 800;
-line-height: 1; letter-spacing: -.03em;
-}
-.kpi__value–green { color: #4ADE80; }
-.kpi__value–red { color: #F87171; }
-.kpi__value–amber { color: var(–amber); }
-.kpi__delta { font-size: .7rem; color: rgba(255,255,255,.3); margin-top: 4px; font-family: 'DM Mono', monospace; }
-
-.dash-mock__table-head {
-display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 80px;
-padding: 8px 20px; gap: 8px;
-border-bottom: 1px solid rgba(255,255,255,.05);
-}
-.th {
-font-size: .65rem; font-weight: 700; text-transform: uppercase;
-letter-spacing: .1em; color: rgba(255,255,255,.22);
-font-family: 'DM Mono', monospace;
-}
-.dash-mock__rows { padding: 4px 20px 16px; }
-.dash-row {
-display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 80px;
-padding: 10px 0; gap: 8px; align-items: center;
-border-bottom: 1px solid rgba(255,255,255,.04);
-transition: background var(–transition); border-radius: var(–radius-sm);
-}
-.dash-row:last-child { border-bottom: none; }
-.dash-row:hover { background: rgba(255,255,255,.03); }
-.dash-cell {
-font-size: .8rem; color: rgba(255,255,255,.65);
-font-family: 'DM Mono', monospace;
-}
-.dash-cell–name { font-weight: 500; color: rgba(255,255,255,.85); font-family: 'DM Sans', sans-serif; }
-.dash-cell–number { color: rgba(255,255,255,.5); text-align: right; }
-.variance-pill {
-display: inline-flex; align-items: center; justify-content: center;
-padding: 3px 9px; border-radius: 999px;
-font-size: .68rem; font-weight: 700;
-font-family: 'DM Mono', monospace;
-}
-.variance-pill–ok { background: rgba(74,222,128,.12); color: #4ADE80; }
-.variance-pill–warn{ background: rgba(245,166,35,.12); color: var(–amber); }
-.variance-pill–alert{background: rgba(248,113,113,.12); color: #F87171; }
-
-/* ─── PROBLEM SECTION ────────────────────────────────── */
-.problem__transition {
-text-align: center; max-width: 52ch; margin: 48px auto 0;
-font-size: 1rem; line-height: 1.7; color: var(–ink-500);
-font-style: italic; padding-top: 48px; border-top: 1px solid var(–ink-100);
-}
-.problem__diagram {
-margin-top: 56px; padding: 40px;
-background: white; border-radius: var(–radius-xl);border: 1px solid var(–ink-100); box-shadow: var(–shadow-sm);
-}
-
-/* ─── MODULE TABS ────────────────────────────────────── */
-.module-tabs {
-display: flex; gap: 4px; flex-wrap: wrap;
-border-bottom: 1px solid var(–ink-100); margin-bottom: 56px;
-}
-.module-tab {
-padding: 12px 20px; font-size: .875rem; font-weight: 600;
-color: var(–ink-300); cursor: pointer; border-radius: var(–radius-sm) var(–radius-sm) 0 0;
-border-bottom: 2px solid transparent; margin-bottom: -1px;
-transition: all var(–transition); display: flex; align-items: center; gap: 8px;
-}
-.module-tab.active { color: var(–green); border-bottom-color: var(–green); background: var(–green-tint); }
-.module-tab:hover:not(.active) { color: var(–ink-700); background: var(–ink-050); }
-
-.module-panel { display: none; }
-.module-panel.active { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
-
-/* ─── FEATURE BULLETS ────────────────────────────────── */
-.feature-list { display: flex; flex-direction: column; gap: 16px; margin-top: 28px; }
-.feature-item { display: flex; align-items: flex-start; gap: 12px; }
-.feature-icon {
-width: 36px; height: 36px; border-radius: var(–radius-sm);
-background: var(–green-tint); display: flex; align-items: center; justify-content: center;
-flex-shrink: 0; margin-top: 1px;
-}
-.feature-item__text {}
-.feature-item__title { font-weight: 600; font-size: .9rem; color: var(–ink-900); margin-bottom: 3px; }
-.feature-item__desc { font-size: .85rem; color: var(–ink-500); line-height: 1.6; }
-
-/* ─── MODULE SCREENSHOT MOCK ─────────────────────────── */
-.module-screen {
-background: white; border-radius: var(–radius-xl);
-border: 1px solid var(–ink-100); box-shadow: var(–shadow-lg);
-overflow: hidden;
-}
-.module-screen__header {
-padding: 14px 18px; background: var(–ink-050);
-border-bottom: 1px solid var(–ink-100);
-display: flex; align-items: center; justify-content: space-between;
-}
-.module-screen__title { font-size: .8rem; font-weight: 700; color: var(–ink-700); letter-spacing: -.01em; }
-.module-screen__badge {
-font-size: .68rem; font-weight: 700; padding: 3px 10px;
-border-radius: 999px; letter-spacing: .05em; text-transform: uppercase;
-font-family: 'DM Mono', monospace;
-}
-.badge–live { background: rgba(45,184,75,.12); color: var(–green-dark); }
-.badge–warn { background: rgba(245,166,35,.12); color: var(–amber); }
-.module-screen__body { padding: 18px; }
-
-/* Simple bar chart */
-.bar-chart { display: flex; flex-direction: column; gap: 10px; }
-.bar-row { display: flex; align-items: center; gap: 10px; }
-.bar-label { font-size: .75rem; color: var(–ink-500); width: 110px; flex-shrink: 0; font-family: 'DM Mono', monospace; }
-.bar-track { flex: 1; height: 10px; background: var(–ink-050); border-radius: 999px; overflow: hidden; }
-.bar-fill { height: 100%; border-radius: 999px; transition: width 1s ease; }
-.bar-fill–green { background: var(–green); }
-.bar-fill–amber { background: var(–amber); }
-.bar-fill–red { background: #F87171; }
-.bar-value { font-size: .72rem; font-weight: 700; width: 44px; text-align: right; font-family: 'DM Mono', monospace; color: var(–ink-700); }
-
-/* Mini stat row */
-.mini-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-top: 16px; }
-.mini-stat {
-background: var(–ink-050); border-radius: var(–radius-md); padding: 12px;
-text-align: center;
-}
-.mini-stat__val {
-font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 800;
-color: var(–ink-900); letter-spacing: -.02em;
-}
-.mini-stat__lbl { font-size: .68rem; color: var(–ink-300); margin-top: 2px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
-
-/* ─── HOW IT WORKS ───────────────────────────────────── */
-.steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 0; position: relative; }
-.steps::before {
-content: ''; position: absolute; top: 40px; left: calc(16.66% + 16px);
-right: calc(16.66% + 16px); height: 1px;
-background: linear-gradient(90deg, var(–ink-100), var(–green), var(–ink-100));
-}
-.step { padding: 0 24px; text-align: center; }
-.step__num {
-width: 52px; height: 52px; border-radius: 50%;background: white; border: 2px solid var(–green);
-display: flex; align-items: center; justify-content: center;
-margin: 0 auto 24px;
-font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.1rem;
-color: var(–green); position: relative; z-index: 1;
-box-shadow: 0 0 0 6px var(–canvas);
-}
-.step__title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.1rem; color: var(–ink-900); margin-bottom: 12px; }
-.step__desc { font-size: .9rem; line-height: 1.65; color: var(–ink-500); }
-.step__compat { margin-top: 16px; font-size: .78rem; color: var(–ink-300); font-style: italic; }
-
-/* ─── COMPARISON TABLE ───────────────────────────────── */
-.comp-table {
-width: 100%; border-collapse: collapse;
-border-radius: var(–radius-xl); overflow: hidden;
-box-shadow: var(–shadow-md);
-font-size: .875rem;
-}
-.comp-table th {
-padding: 16px 20px; text-align: left; background: var(–ink-900);
-font-family: 'Syne', sans-serif; font-size: .78rem; font-weight: 700;
-letter-spacing: .06em; text-transform: uppercase; color: rgba(255,255,255,.5);
-}
-.comp-table th.col-b { background: var(–green); color: white; }
-.comp-table td {
-padding: 13px 20px; background: white; border-bottom: 1px solid var(–ink-100);
-color: var(–ink-700); vertical-align: middle;
-}
-.comp-table td.col-b {
-background: rgba(45,184,75,.04); font-weight: 600; color: var(–ink-900);
-}
-.comp-table tr:last-child td { border-bottom: none; }
-.comp-table tr:hover td { background: var(–ink-050); }
-.comp-table tr:hover td.col-b { background: rgba(45,184,75,.07); }
-.check { display: inline-flex; align-items: center; gap: 5px; }
-.check–yes { color: var(–green-dark); }
-.check–no { color: var(–ink-100); }
-.check–part{ color: var(–amber); }
-
-/* ─── SOCIAL PROOF ───────────────────────────────────── */
-.proof-stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 24px; margin-bottom: 64px; }
-.proof-stat {
-text-align: center; padding: 32px 20px;
-background: white; border-radius: var(–radius-xl);
-border: 1px solid var(–ink-100); box-shadow: var(–shadow-sm);
-}
-.proof-stat__num {
-font-family: 'Syne', sans-serif; font-size: 2.4rem; font-weight: 800;
-color: var(–green); letter-spacing: -.04em; line-height: 1;
-}
-.proof-stat__lbl { font-size: .82rem; color: var(–ink-300); margin-top: 6px; font-weight: 500; }
-.proof-quote {
-background: var(–dark-bg); border-radius: var(–radius-2xl); padding: 52px 56px;
+/* SOLUTIONS HERO */
+.solutions-hero {
+background: var(--dark-bg); padding: 120px 0 80px; text-align: center;
 position: relative; overflow: hidden;
 }
-.proof-quote::before {
+.solutions-hero::before {
 content: ''; position: absolute; inset: 0;
-background: radial-gradient(ellipse 60% 60% at 30% 50%, rgba(45,184,75,.12) 0%, transparent 65%);
+background: radial-gradient(ellipse 50% 50% at 50% 40%, rgba(45,184,75,.12) 0%, transparent 60%);
 pointer-events: none;
 }
-.proof-quote__mark {
-font-family: 'Syne', sans-serif; font-size: 6rem; line-height: .8;
-color: rgba(45,184,75,.18); font-weight: 800;
-position: absolute; top: 24px; left: 40px; pointer-events: none;
-}
-.proof-quote__text {
-font-family: 'Syne', sans-serif; font-size: clamp(1.1rem, 2vw, 1.5rem);
-font-weight: 500; color: white; line-height: 1.55; letter-spacing: -.02em;
-max-width: 60ch; position: relative; z-index: 1;
-}
-.proof-quote__author {
-margin-top: 28px; display: flex; align-items: center; gap: 14px;
-position: relative; z-index: 1;
-}
-.proof-quote__avatar {
-width: 44px; height: 44px; border-radius: 50%;
-background: var(–dark-mid); border: 2px solid rgba(45,184,75,.3);
-display: flex; align-items: center; justify-content: center;
-font-family: 'Syne', sans-serif; font-weight: 800; font-size: .9rem; color: var(–mint);
-}
-.proof-quote__name { font-weight: 600; color: white; font-size: .9rem; }
-.proof-quote__role { font-size: .8rem; color: rgba(255,255,255,.4); margin-top: 2px; }
+.solutions-hero__inner { position: relative; z-index: 1; }
+.solutions-hero__sub { font-size: 1.1rem; color: rgba(255,255,ffffff,.5); max-width: 52ch; margin: 20px auto 0; }
 
-/* ─── ROI ────────────────────────────────────────────── */
-.roi-blocks { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 52px; }
-.roi-block {
-padding: 32px 28px; border-radius: var(–radius-xl);
-background: white; border: 1px solid var(–ink-100);
-position: relative; overflow: hidden;
+.segment-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: -60px; position: relative; z-index: 2; }
+.segment-card {
+background: white; border-radius: var(--radius-xl);
+border: 1px solid var(--ink-100); box-shadow: var(--shadow-lg);
+padding: 36px 28px;
 }
-.roi-block::after {
-content: ''; position: absolute; bottom: 0; left: 0; right: 0;
-height: 3px; background: var(–green);
-}
-.roi-block__icon-wrap {width: 48px; height: 48px; border-radius: var(–radius-lg);
-background: var(–green-tint); display: flex; align-items: center; justify-content: center;
+.segment-card__icon {
+width: 56px; height: 56px; border-radius: var(--radius-lg);
+background: var(--green-tint); display: flex; align-items: center; justify-content: center;
 margin-bottom: 20px;
 }
-.roi-block__title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.05rem; color: var(–ink-900); margin-bottom: 10px; }
-.roi-block__desc { font-size: .875rem; line-height: 1.65; color: var(–ink-500); }
-.roi-anchor {
-text-align: center; margin-top: 52px; padding-top: 48px;
-border-top: 1px solid var(–ink-100);
+.segment-card__title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.15rem; color: var(--ink-900); margin-bottom: 10px; }
+.segment-card__desc { font-size: .875rem; line-height: 1.65; color: var(--ink-500); margin-bottom: 20px; }
+.segment-card__modules { display: flex; flex-wrap: wrap; gap: 6px; }
+.module-tag {
+font-size: .72rem; font-weight: 600; padding: 4px 10px;
+border-radius: 999px; background: var(--green-tint); color: var(--green-dark);
 }
-.roi-anchor__stat {
-font-family: 'Syne', sans-serif; font-size: clamp(1.6rem, 3vw, 2.2rem);
-font-weight: 800; color: var(–ink-900); letter-spacing: -.03em;
-}
-.roi-anchor__stat span { color: var(–green); }
 
-/* ─── CTA SECTION ────────────────────────────────────── */
+/* POSITIONING */
+.pos-diagram {
+background: white; border-radius: var(--radius-2xl);
+border: 1px solid var(--ink-100); box-shadow: var(--shadow-md);
+padding: 48px; display: flex; align-items: center; justify-content: center;
+gap: 16px; flex-wrap: wrap;
+}
+.pos-node {
+border-radius: var(--radius-lg); padding: 20px 28px; text-align: center;
+border: 1px solid var(--ink-100); min-width: 160px;
+background: var(--ink-050);
+}
+.pos-node–bountip {
+background: var(--green); border-color: var(--green-dark);
+box-shadow: 0 8px 32px rgba(45,184,75,.30);
+transform: scale(1.06);
+}
+.pos-node__label {
+font-size: .7rem; font-weight: 700; letter-spacing: .1em;
+text-transform: uppercase; color: var(--ink-300); margin-bottom: 8px;
+}
+.pos-node–bountip .pos-node__label { color: rgba(255,255,255,.65); }
+.pos-node__name {
+font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1rem; color: var(--ink-900);
+}
+.pos-node–bountip .pos-node__name { color: white; }
+
+/* CTA */
 .cta-section {
-background: var(–dark-bg); padding: 120px 0; text-align: center;
+background: var(--dark-bg); padding: 120px 0; text-align: center;
 position: relative; overflow: hidden;
 }
 .cta-section::before {
@@ -548,172 +287,40 @@ font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 800;
 color: white; letter-spacing: -.04em; line-height: 1.1;
 max-width: 22ch; margin: 0 auto 20px;
 }
-.cta-section__headline em { font-style: normal; color: var(–mint); }
+.cta-section__headline em { font-style: normal; color: var(--mint); }
 .cta-section__sub { font-size: 1.05rem; line-height: 1.65; color: rgba(255,255,255,.5); max-width: 50ch; margin: 0 auto 40px; }
-.cta-section__actions { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 36px; }
-.cta-trust { display: flex; align-items: center; justify-content: center; gap: 36px; flex-wrap: wrap; }
-.cta-trust__item { display: flex; align-items: center; gap: 7px; font-size: .82rem; color: rgba(255,255,255,.35); font-weight: 500; }
-.cta-trust__check { color: var(–mint); }
+.cta-section__actions { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
 
-/* ─── FOOTER ─────────────────────────────────────────── */
-.footer {
-background: var(–ink-900); padding: 64px 0 32px;
-}
-.footer__grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 56px; }
-.footer__brand {}
-.footer__logo { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
-.footer__logo-text { font-family: 'Syne', sans-serif; font-size: 1.2rem; font-weight: 800; color: white; }
-.footer__tagline { font-size: .875rem; color: rgba(255,255,255,.35); line-height: 1.6; max-width: 28ch; }
-.footer__col-title { font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.25); margin-bottom: 16px; }
-.footer__links { display: flex; flex-direction: column; gap: 10px; }
-.footer__link { font-size: .875rem; color: rgba(255,255,255,.45); transition: color var(–transition); }
-.footer__link:hover { color: white; }
-.footer__bottom {
-border-top: 1px solid rgba(255,255,255,.07); padding-top: 24px;
-display: flex; align-items: center; justify-content: space-between;
-font-size: .8rem; color: rgba(255,255,255,.25);
-}
-
-/* ─── SOLUTIONS PAGE ─────────────────────────────────── */
-.solutions-hero {
-background: var(–dark-bg); padding: 120px 0 80px; text-align: center;
-position: relative; overflow: hidden;
-}
-.solutions-hero::before {
-content: ''; position: absolute; inset: 0;
-background: radial-gradient(ellipse 50% 50% at 50% 40%, rgba(45,184,75,.12) 0%, transparent 60%);
-pointer-events: none;
-}
-.solutions-hero__inner { position: relative; z-index: 1; }
-.solutions-hero__sub { font-size: 1.1rem; color: rgba(255,255,255,.5); max-width: 52ch; margin: 20px auto 0; line-height: 1.65; }
-
-.segment-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: -60px; position: relative; z-index: 2; }
-.segment-card {
-background: white; border-radius: var(–radius-xl);
-border: 1px solid var(–ink-100); box-shadow: var(–shadow-lg);
-padding: 36px 28px; cursor: pointer;
-transition: all var(–transition);
-position: relative; overflow: hidden;
-}
-.segment-card::before {content: ''; position: absolute; top: 0; left: 0; right: 0;
-height: 4px; background: var(–green);
-transform: scaleX(0); transform-origin: left; transition: transform var(–transition);
-}
-.segment-card:hover { transform: translateY(-4px); box-shadow: var(–shadow-xl); }
-.segment-card:hover::before { transform: scaleX(1); }
-.segment-card__icon {
-width: 56px; height: 56px; border-radius: var(–radius-lg);
-background: var(–green-tint); display: flex; align-items: center; justify-content: center;
-margin-bottom: 20px;
-}
-.segment-card__title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: 1.15rem; color: var(–ink-900); margin-bottom: 10px; }
-.segment-card__desc { font-size: .875rem; line-height: 1.65; color: var(–ink-500); margin-bottom: 20px; }
-.segment-card__modules { display: flex; flex-wrap: wrap; gap: 6px; }
-.module-tag {
-font-size: .72rem; font-weight: 600; padding: 4px 10px;
-border-radius: 999px; background: var(–green-tint); color: var(–green-dark);
-letter-spacing: .02em;
-}
-
-/* ─── INLINE SECTION HEADER ──────────────────────────── */
+/* SECTION HEADER */
 .section-header { margin-bottom: 52px; }
 .section-header–centred { text-align: center; }
-.section-header__sub { font-size: 1rem; line-height: 1.7; color: var(–ink-500); max-width: 56ch; margin-top: 14px; }
+.section-header__sub { font-size: 1rem; line-height: 1.7; color: var(--ink-500); max-width: 56ch; margin-top: 14px; }
 .section-header–centred .section-header__sub { margin-left: auto; margin-right: auto; }
 
-/* ─── DIFFERENTIATORS ────────────────────────────────── */
-.diff-blocks { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 52px; }
-.diff-block {
-padding: 28px; border-radius: var(–radius-xl);
-border: 1px solid var(–ink-100); background: white;
-transition: all var(–transition);
-}
-.diff-block:hover { border-color: rgba(45,184,75,.3); box-shadow: 0 0 0 3px rgba(45,184,75,.07); }
-.diff-block__icon {
-width: 44px; height: 44px; border-radius: var(–radius-md);
-background: var(–green-tint); display: flex; align-items: center; justify-content: center;
-margin-bottom: 16px;
-}
-.diff-block__title { font-family: 'Syne', sans-serif; font-weight: 700; font-size: .975rem; color: var(–ink-900); margin-bottom: 8px; }
-.diff-block__desc { font-size: .85rem; line-height: 1.65; color: var(–ink-500); }
-
-/* ─── POSITIONING DIAGRAM ────────────────────────────── */
-.pos-diagram {
-background: white; border-radius: var(–radius-2xl);
-border: 1px solid var(–ink-100); box-shadow: var(–shadow-md);
-padding: 48px; display: flex; align-items: center; justify-content: center;
-gap: 16px; flex-wrap: wrap; position: relative;
-}
-.pos-node {
-border-radius: var(–radius-lg); padding: 20px 28px; text-align: center;
-border: 1px solid var(–ink-100); min-width: 160px;
-}
-.pos-node–pos { background: var(–ink-050); }
-.pos-node–erp { background: var(–ink-050); }
-.pos-node–inv { background: var(–ink-050); }
-.pos-node–bountip {
-background: var(–green); border-color: var(–green-dark);
-box-shadow: 0 8px 32px rgba(45,184,75,.30);
-transform: scale(1.06);
-}
-.pos-node__label {
-font-size: .7rem; font-weight: 700; letter-spacing: .1em;
-text-transform: uppercase; color: var(–ink-300); margin-bottom: 8px;
-}
-.pos-node–bountip .pos-node__label { color: rgba(255,255,255,.65); }
-.pos-node__name {
-font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1rem; color: var(–ink-900);
-}
-.pos-node–bountip .pos-node__name { color: white; font-size: 1.1rem; }
-.pos-node__sub { font-size: .75rem; color: var(–ink-300); margin-top: 4px; }
-.pos-node–bountip .pos-node__sub { color: rgba(255,255,255,.65); }
-.pos-arrow { color: var(–ink-100); font-size: 1.5rem; align-self: center; }
-.pos-arrow–green { color: var(–green); }
-
-/* ─── INTEGRATIONS ───────────────────────────────────── */
-.integrations-strip {
-padding: 40px 0; border-top: 1px solid var(–ink-100); border-bottom: 1px solid var(–ink-100);
-display: flex; align-items: center; gap: 48px; overflow: hidden;
-}
-.integration-item {
-display: flex; align-items: center; gap: 10px; flex-shrink: 0;
-font-weight: 600; font-size: .875rem; color: var(–ink-300);
-}
-
-/* ─── RESPONSIVE ─────────────────────────────────────── */
+/* RESPONSIVE */
 @media (max-width: 900px) {
-.hero__grid, .grid-2, .module-panel.active, .module-panel { grid-template-columns: 1fr !important; }
-.grid-3, .grid-4, .proof-stats, .roi-blocks, .diff-blocks, .segment-cards { grid-template-columns: 1fr 1fr; }
+.hero__grid, .grid-2, .segment-cards { grid-template-columns: 1fr; gap: 40px; }
 .footer__grid { grid-template-columns: 1fr 1fr; }
-.steps { gap: 40px; }
-.steps::before { display: none; }
-.dash-mock__kpis { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 600px) {
-.grid-3, .grid-4, .proof-stats, .roi-blocks, .diff-blocks, .segment-cards { grid-template-columns: 1fr; }
-.hero__ctas, .cta-section__actions { flex-direction: column; }
+.container { padding: 0 18px; }
+.section { padding: 56px 0; }
+.hero__ctas, .cta-section__actions { flex-direction: column; align-items: stretch; }
 .btn–primary-lg, .btn–ghost { width: 100%; justify-content: center; }
-.hero__trust { gap: 20px; }
+.hero__trust { gap: 16px; flex-wrap: wrap; }
 .footer__grid { grid-template-columns: 1fr; }
-.dash-mock__table-head, .dash-row { grid-template-columns: 2fr 1fr 1fr; }
-.dash-cell:nth-child(4) { display: none; }
-.nav__links { display: none; }
-.page-tabs { overflow-x: auto; }
-.proof-quote { padding: 32px 24px; }
+.pos-diagram { flex-direction: column; padding: 24px 16px; }
+.segment-cards { grid-template-columns: 1fr; }
 }
 
 </style>
 </head>
 <body>
 
-<!-- ═══════════════════════════════════════════════════════════════
- NAVIGATION
-════════════════════════════════════════════════════════════════ -->
-
+<!-- NAVIGATION -->
 <nav class="nav" id="nav">
  <div class="nav__inner">
  <a class="nav__logo" href="#">
- <!-- Bountip logo SVG — matches uploaded brand mark -->
  <svg class="nav__logo-icon" viewBox="0 0 36 36" fill="none">
  <rect width="36" height="36" rx="8" fill="#2DB84B"/>
  <rect x="10" y="8" width="4" height="20" rx="2" fill="white"/>
@@ -722,680 +329,145 @@ font-weight: 600; font-size: .875rem; color: var(–ink-300);
  </svg>
  <span class="nav__logo-text">BOUNTIP</span>
  </a>
-<ul class="nav__links">
- <li>
- <span class="nav__link" onclick="showPage('homepage')">
- Product
- <svg class="nav__caret" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
- </span>
- </li>
- <li>
- <span class="nav__link" onclick="showPage('solutions')">
- Solutions
- <svg class="nav__caret" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
- </span>
- </li>
- <li><span class="nav__link">Why Bountip</span></li>
- <li><span class="nav__link">Pricing</span></li>
- <li><span class="nav__link">Resources</span></li>
-</ul>
-
-<div class="nav__actions">
+ <div class="nav__actions">
  <span class="nav__login">Log In</span>
- <a class="btn btn--primary" href="#">
- <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="1" y="3" width="12" height="9" rx="1.5" stroke="white" stroke-width="1.4"/><path d="M5 3V2.5A1.5 1.5 0 016.5 1h1A1.5 1.5 0 019 2.5V3" stroke="white" stroke-width="1.4"/><path d="M1 7h12" stroke="white" stroke-width="1.4"/><path d="M5 7v1.5" stroke="white" stroke-width="1.4" stroke-linecap="round"/><path d="M8.5 7v1.5" stroke="white" stroke-width="1.4" stroke-linecap="round"/></svg>
- Get a Demo
- </a>
-</div>
-
+ <a class="btn btn–primary" href="#">Get a Demo</a>
+ </div>
  </div>
 </nav>
 
-<!-- Page switcher tabs -->
-
-<div class="page-tabs" style="padding-left:28px; margin-top:66px;">
- <div class="page-tab active" onclick="showPage('homepage')">Homepage</div>
- <div class="page-tab" onclick="showPage('solutions')">Solutions Page</div>
- <div class="page-tab" onclick="showPage('product')">Product Page</div>
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════
- PAGE 1: HOMEPAGE
-════════════════════════════════════════════════════════════════ -->
-
-<div class="page active" id="page-homepage">
-
- <!-- HERO -->
-
- <section class="hero">
+<!-- HERO -->
+<section class="hero" style="margin-top: 66px;">
  <div class="container">
  <div class="hero__grid">
  <div>
  <div class="hero__eyebrow">
- <div class="hero__eyebrow-dot"></div>
- <span class="t-eyebrow t-eyebrow--light">Restaurant Operations Platform</span>
+ <span class="t-eyebrow t-eyebrow–light">Restaurant Operations</span>
  </div>
  <h1 class="t-display">
- Your Restaurant Runs on <em>Margins</em>.<br>Start Treating Them That Way.
+ Your Restaurant Runs on <em>Margins.</em><br>Start Treating Them That Way.
  </h1>
-
- <p class="t-body--lg" style="margin-top:24px; max-width:48ch;">Bountip is the operational system that connects your inventory, recipes, and purchasing into one real-time view — so you always know your true food cost, across every location.
+ <p class="t-body–lg" style="margin-top:24px; max-width:48ch;">
+ Bountip is the operational system that connects your inventory, recipes, and purchasing into one real-time view — so you always know your true food cost.
  </p>
-
  <div class="hero__ctas">
- <a class="btn btn--primary-lg" href="#">
- <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="3" width="14" height="11" rx="2" stroke="white" stroke-width="1.5"/><path d="M6 3V2A2 2 0 0110 2v1" stroke="white" stroke-width="1.5"/><path d="M1 8h14" stroke="white" stroke-width="1.5"/></svg>
- Book a Demo
- </a>
- <a class="btn btn--ghost" href="#">
- <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="white" stroke-width="1.4"/><path d="M6 5.5l4 2.5-4 2.5V5.5z" fill="white"/></svg>
- See How It Works
- </a>
+ <a class="btn btn–primary-lg" href="#">Book a Demo</a>
+ <a class="btn btn–ghost" href="#">See How It Works</a>
  </div>
-
  <div class="hero__trust">
- <div class="hero__trust-item">
- <div class="hero__trust-number">&#x20A6;5.2B+</div>
+ <div>
+ <div class="hero__trust-number">₦5.2B+</div>
  <div class="hero__trust-label">Sales Processed</div>
  </div>
- <div class="hero__trust-divider"></div>
- <div class="hero__trust-item">
+ <div style="width:1px;height:36px;background:rgba(255,255,255,.1);"></div>
+ <div>
  <div class="hero__trust-number">50+</div>
  <div class="hero__trust-label">Restaurants</div>
  </div>
- <div class="hero__trust-divider"></div>
- <div class="hero__trust-item">
+ <div style="width:1px;height:36px;background:rgba(255,255,255,.1);"></div>
+ <div>
  <div class="hero__trust-number">388K+</div>
  <div class="hero__trust-label">Orders Tracked</div>
  </div>
  </div>
  </div>
+ </div>
+</section>
 
- <!-- DASHBOARD MOCK -->
- <div class="dash-mock">
- <div class="dash-mock__topbar">
- <div class="dash-mock__title">Operations Overview &middot; Lagos Central</div>
- <div class="live-badge"><div class="live-badge__dot"></div> Live</div>
+<!-- SOLUTIONS (NOW PROMINENT) -->
+<section class="solutions-hero">
+ <div class="container solutions-hero__inner">
+ <div class="t-eyebrow t-eyebrow–light" style="margin-bottom:16px;">For Every Stage</div>
+ <h2 class="t-display" style="margin:0 auto;text-align:center;max-width:20ch;">
+ Built for Your <em>Restaurant</em>
+ </h2>
+ <p class="solutions-hero__sub">Whether you run one kitchen or twenty, Bountip adapts to your scale — without complexity you don't need.</p>
  </div>
+</section>
 
- <div class="dash-mock__kpis">
- <div class="kpi">
- <div class="kpi__label">Food Cost %</div>
- <div class="kpi__value kpi__value--green">31.4%</div>
- <div class="kpi__delta">&#x2193; 2.8% vs last week</div>
- </div>
- <div class="kpi">
- <div class="kpi__label">Waste Today</div>
- <div class="kpi__value kpi__value--amber">&#x20A6;14.2K</div>
- <div class="kpi__delta">&#x2191; 18% vs avg</div>
- </div>
- <div class="kpi">
- <div class="kpi__label">Variance (30d)</div>
- <div class="kpi__value kpi__value--red">&#x2212;&#x20A6;84K</div>
- <div class="kpi__delta">3 items flagged</div>
- </div>
- </div>
-
- <div class="dash-mock__table-head">
- <div class="th">Ingredient</div>
- <div class="th">Expected</div>
- <div class="th">Actual</div>
- <div class="th">Variance</div>
- <div class="th">Status</div>
- </div>
-
- <div class="dash-mock__rows">
- <div class="dash-row">
- <div class="dash-cell dash-cell--name">Chicken Breast</div>
- <div class="dash-cell dash-cell--number">48 kg</div>
- <div class="dash-cell dash-cell--number">41.2 kg</div>
- <div class="dash-cell dash-cell--number">&#x2212;6.8 kg</div>
- <div class="dash-cell"><span class="variance-pill variance-pill--alert">&#x2212;14%</span></div>
- </div>
- <div class="dash-row">
- <div class="dash-cell dash-cell--name">Tomato Paste</div>
- <div class="dash-cell dash-cell--number">12 kg</div>
- <div class="dash-cell dash-cell--number">11.4 kg</div>
- <div class="dash-cell dash-cell--number">&#x2212;0.6 kg</div>
- <div class="dash-cell"><span class="variance-pill variance-pill--warn">&#x2212;5%</span></div>
- </div>
- <div class="dash-row">
- <div class="dash-cell dash-cell--name">Jasmine Rice</div>
- <div class="dash-cell dash-cell--number">80 kg</div>
- <div class="dash-cell dash-cell--number">79.2 kg</div>
- <div class="dash-cell dash-cell--number">&#x2212;0.8 kg</div>
- <div class="dash-cell"><span class="variance-pill variance-pill--ok">&#x2212;1%</span></div>
- </div><div class="dash-row">
- <div class="dash-cell dash-cell--name">Palm Oil</div>
- <div class="dash-cell dash-cell--number">20 L</div>
- <div class="dash-cell dash-cell--number">20.1 L</div>
- <div class="dash-cell dash-cell--number">+0.1 L</div>
- <div class="dash-cell"><span class="variance-pill variance-pill--ok">OK</span></div>
- </div>
- </div>
- </div>
- </div>
-</div>
-
- </section>
-
- <!-- PROBLEM SECTION -->
-
- <section class="section section--tinted">
+<section style="padding-bottom:80px;background:var(--canvas);">
  <div class="container">
- <div class="section-header">
- <div class="t-eyebrow" style="margin-bottom:14px;">The Reality of Running a Restaurant</div>
- <h2 class="t-h2">You Know Your Revenue.<br>Do You Know What's Left?</h2>
- <p class="section-header__sub" style="margin-top:16px;">
- Most restaurants run on instinct, spreadsheets, and month-end surprises. By the time you see the numbers, the damage is done.
- </p>
- </div>
- <div class="grid-3">
- <!-- Card 1 -->
- <div style="background:white; border-radius:var(--radius-xl); padding:32px 28px; border:1px solid var(--ink-100); box-shadow:var(--shadow-sm);">
- <div style="width:48px;height:48px;background:rgba(248,113,113,.1);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
- <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 3v14M3 11h14" stroke="#F87171" stroke-width="2" stroke-linecap="round"/><circle cx="11" cy="11" r="9" stroke="#F87171" stroke-width="1.5"/><path d="M7 15l8-8" stroke="#F87171" stroke-width="1.5" stroke-linecap="round"/></svg>
- </div>
- <h3 class="t-h3" style="margin-bottom:10px;">Food costs you cannot see</h3>
- <p class="t-body">Ingredients move through your kitchen every day. Without real-time tracking, you are estimating — and estimates are always optimistic.</p>
- </div>
-
- <!-- Card 2 -->
- <div style="background:white; border-radius:var(--radius-xl); padding:32px 28px; border:1px solid var(--ink-100); box-shadow:var(--shadow-sm);">
- <div style="width:48px;height:48px;background:rgba(245,166,35,.1);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
- <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="3" y="3" width="7" height="7" rx="1.5" stroke="#F5A623" stroke-width="1.5"/><rect x="12" y="3" width="7" height="7" rx="1.5" stroke="#F5A623" stroke-width="1.5"/><rect x="3" y="12" width="7" height="7" rx="1.5" stroke="#F5A623" stroke-width="1.5"/><rect x="12" y="12" width="7" height="7" rx="1.5" stroke="#F5A623" stroke-width="1.5"/><path d="M9.5 6.5h3M6.5 9.5v3M15.5 9.5v3M12.5 15.5h3" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="1.5 1.5"/></svg>
- </div>
- <h3 class="t-h3" style="margin-bottom:10px;">Systems that do not connect</h3>
- <p class="t-body">Your POS tracks sales. Suppliers send invoices. Your chef runs a spreadsheet. None of it connects. None of it adds up.</p>
- </div>
-
- <!-- Card 3 -->
- <div style="background:white; border-radius:var(--radius-xl); padding:32px 28px; border:1px solid var(--ink-100); box-shadow:var(--shadow-sm);">
- <div style="width:48px;height:48px;background:rgba(45,119,210,.1);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center;margin-bottom:20px;">
- <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 19h16M5 15V9M9 15V5M13 15V8M17 15V11" stroke="#2D77D2" stroke-width="1.8" stroke-linecap="round"/></svg>
- </div>
- <h3 class="t-h3" style="margin-bottom:10px;">Decisions on last month's data</h3>
- <p class="t-body">By the time food cost hits your P&L, the problem is weeks old. You are managing backwards — reacting instead of preventing.</p>
+ <div class="segment-cards">
+ <div class="segment-card">
+ <div class="segment-card__icon"><svg width="24" height="24" viewBox="0 0 28 28" fill="none"><path d="M4 22V10l10-6 10 6v12" stroke="#2DB84B" stroke-width="1.8" stroke-linejoin="round"/><rect x="10" y="14" width="8" height="8" rx="1.5" stroke="#2DB84B" stroke-width="1.6"/></svg></div>
+ <div class="segment-card__title">Independent Restaurants</div>
+ <div class="segment-card__desc">Get control of your food cost from day one. No enterprise complexity — just visibility you need.</div>
+ <div class="segment-card__modules">
+ <span class="module-tag">Inventory</span>
+ <span class="module-tag">Menu Costing</span>
+ <span class="module-tag">Analytics</span>
  </div>
  </div>
 
- <p class="problem__transition">
- There is a layer between your POS and your profit that most restaurants leave unmanaged.<br>That is where Bountip operates.
- </p>
-</div></section>
+ <div class="segment-card">
+ <div class="segment-card__icon"><svg width="24" height="24" viewBox="0 0 28 28" fill="none"><rect x="3" y="8" width="10" height="14" rx="1.5" stroke="#2DB84B" stroke-width="1.7"/><rect x="15" y="5" width="10" height="17" rx="1.5" stroke="#2DB84B" stroke-width="1.7"/></svg></div>
+ <div class="segment-card__title">Multi-Location Operators</div>
+ <div class="segment-card__desc">Standardise across every site without losing local flexibility. One view, every kitchen, full control.</div>
+ <div class="segment-card__modules">
+ <span class="module-tag">Multi-Location</span>
+ <span class="module-tag">Procurement</span>
+ <span class="module-tag">Analytics</span>
+ </div>
+ </div>
 
- <!-- PRODUCT MODULES -->
+ <div class="segment-card">
+ <div class="segment-card__icon"><svg width="24" height="24" viewBox="0 0 28 28" fill="none"><rect x="2" y="6" width="24" height="17" rx="2.5" stroke="#2DB84B" stroke-width="1.7"/><path d="M8 14h12M8 18h8" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+ <div class="segment-card__title">Enterprise Chains</div>
+ <div class="segment-card__desc">Make food cost a live number. The system of record for large-scale restaurant operations.</div>
+ <div class="segment-card__modules">
+ <span class="module-tag">Full Platform</span>
+ <span class="module-tag">API Access</span>
+ <span class="module-tag">Custom Reporting</span>
+ </div>
+ </div>
+ </div>
+ </div>
+</section>
 
- <section class="section">
+<!-- POSITIONING DIAGRAM -->
+<section class="section section–tinted">
  <div class="container">
- <div class="section-header">
- <div class="t-eyebrow" style="margin-bottom:14px;">The Bountip Platform</div>
- <h2 class="t-h2">Every Part of Your Operation.<br>One System.</h2>
- <p class="section-header__sub">From the stockroom to the supplier invoice to the boardroom — Bountip gives you the operational control your POS was never built to provide.</p>
+ <div class="section-header section-header–centred">
+ <div class="t-eyebrow" style="margin-bottom:14px;">Where Bountip Sits</div>
+ <h2 class="t-h2">The Missing Layer Between<br>Your POS and Your Profit</h2>
+ <p class="section-header__sub">Your POS handles transactions. Your accountant handles the books. Bountip owns the operational middle.</p>
  </div>
- <!-- Module tabs -->
- <div class="module-tabs">
- <div class="module-tab active" onclick="showModule('inventory')">
- <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><rect x="1.5" y="1.5" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M4.5 7.5h6M7.5 4.5v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
- Inventory
+ <div class="pos-diagram">
+ <div class="pos-node">
+ <div class="pos-node__label">Transaction Layer</div>
+ <div class="pos-node__name">POS Systems</div>
  </div>
- <div class="module-tab" onclick="showModule('costing')">
- <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><circle cx="7.5" cy="7.5" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 4.5v3l2 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
- Menu Costing
+ <div style="color:var(--ink-100);font-size:1.5rem;align-self:center;">→</div>
+ <div class="pos-node pos-node–bountip">
+ <div class="pos-node__label">Operational Layer</div>
+ <div class="pos-node__name">Bountip</div>
  </div>
- <div class="module-tab" onclick="showModule('procurement')">
- <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2 3h11l-1.5 6H3.5L2 3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="5.5" cy="12" r="1" stroke="currentColor" stroke-width="1.5"/><circle cx="10.5" cy="12" r="1" stroke="currentColor" stroke-width="1.5"/></svg>
- Procurement
- </div>
- <div class="module-tab" onclick="showModule('analytics')">
- <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M2 13h11M4 10V6M7.5 10V3M11 10V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
- Analytics
- </div>
- <div class="module-tab" onclick="showModule('multilocation')">
- <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><circle cx="7.5" cy="5.5" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 8C4.5 8 2 9.5 2 11.5h11C13 9.5 10.5 8 7.5 8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
- Multi-Location
+ <div style="color:var(--ink-100);font-size:1.5rem;align-self:center;">→</div>
+ <div class="pos-node">
+ <div class="pos-node__label">Financial Layer</div>
+ <div class="pos-node__name">ERP / Finance</div>
  </div>
  </div>
+ </div>
+</section>
 
- <!-- INVENTORY PANEL -->
- <div class="module-panel active" id="panel-inventory">
- <div>
- <div class="t-eyebrow" style="margin-bottom:12px;">Inventory Management</div>
- <h3 class="t-h2" style="font-size:1.7rem;">Know Exactly What You Have.<br>Before You Run Out.</h3>
- <p class="t-body" style="margin-top:14px;">Real-time stock levels by ingredient, location, and unit. Automated depletion as sales happen. Variance reports that show you the gap between what should be used and what actually was.</p>
-
- <div class="feature-list">
- <div class="feature-item">
- <div class="feature-icon">
- <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 9h14M2 5h14M2 13h8" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round"/></svg>
- </div>
- <div class="feature-item__text">
- <div class="feature-item__title">Live stock levels — no manual counts</div>
- <div class="feature-item__desc">Inventory updates automatically as orders are processed through your POS.</div>
- </div>
- </div>
- <div class="feature-item">
- <div class="feature-icon">
- <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 15l4-4 3 3 5-7" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
- </div>
- <div class="feature-item__text">
- <div class="feature-item__title">Variance alerts: theoretical vs. actual usage</div>
- <div class="feature-item__desc">Flag discrepancies before they become expensive patterns.</div>
- </div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="#2DB84B" stroke-width="1.5"/><path d="M9 5v4l2.5 2" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg>
- </div>
- <div class="feature-item__text">
- <div class="feature-item__title">Waste logging with root-cause tracking</div>
- <div class="feature-item__desc">Log waste by station, shift, and category — and see where it is coming from.</div>
- </div>
- </div>
- <div class="feature-item">
- <div class="feature-icon">
- <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="4" width="14" height="11" rx="2" stroke="#2DB84B" stroke-width="1.5"/><path d="M6 8h6M6 11h4" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/><path d="M6 4V3" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/><path d="M12 4V3" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg>
- </div>
- <div class="feature-item__text">
- <div class="feature-item__title">Offline mode — works without internet</div>
- <div class="feature-item__desc">Critical for markets with unreliable connectivity. Data syncs when reconnected.</div>
- </div>
- </div>
- </div>
-
- <div style="margin-top:28px;">
- <a class="btn btn--primary" href="#">
- Explore Inventory Module
- <span class="arrow">&#x2192;</span>
- </a>
- </div>
- </div>
-
- <!-- Screen mock -->
- <div class="module-screen">
- <div class="module-screen__header">
- <div class="module-screen__title">Inventory &mdash; Abuja Central</div>
- <span class="module-screen__badge badge--live">Live</span>
- </div>
- <div class="module-screen__body">
- <div class="bar-chart">
- <div class="bar-row"><span class="bar-label">Chicken Breast</span><div class="bar-track"><div class="bar-fill bar-fill--red" style="width:28%"></div></div><span class="bar-value" style="color:#F87171">28%</span></div>
- <div class="bar-row"><span class="bar-label">Tomato Paste</span><div class="bar-track"><div class="bar-fill bar-fill--amber" style="width:55%"></div></div><span class="bar-value" style="color:var(--amber)">55%</span></div>
- <div class="bar-row"><span class="bar-label">Jasmine Rice</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:82%"></div></div><span class="bar-value" style="color:var(--green)">82%</span></div>
- <div class="bar-row"><span class="bar-label">Palm Oil</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:91%"></div></div><span class="bar-value" style="color:var(--green)">91%</span></div>
- <div class="bar-row"><span class="bar-label">Plantain</span><div class="bar-track"><div class="bar-fill bar-fill--amber" style="width:43%"></div></div><span class="bar-value" style="color:var(--amber)">43%</span></div>
- <div class="bar-row"><span class="bar-label">Pepper Mix</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:77%"></div></div><span class="bar-value" style="color:var(--green)">77%</span></div>
- </div>
- <div class="mini-stats">
- <div class="mini-stat"><div class="mini-stat__val" style="color:#F87171">2</div><div class="mini-stat__lbl">Low Stock</div></div>
- <div class="mini-stat"><div class="mini-stat__val" style="color:var(--amber)">&#x2212;14%</div><div class="mini-stat__lbl">Variance</div></div>
- <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">98%</div><div class="mini-stat__lbl">Accuracy</div></div>
- </div>
- </div>
- </div>
- </div>
-
- <!-- COSTING PANEL -->
- <div class="module-panel" id="panel-costing">
- <div>
- <div class="t-eyebrow" style="margin-bottom:12px;">Menu Engineering &amp; Costing</div>
- <h3 class="t-h2" style="font-size:1.7rem;">Know the True Margin<br>on Every Dish.</h3>
-
- <p class="t-body" style="margin-top:14px;">Bountip calculates the real cost of every recipe at the ingredient level. When supplier prices change, your dish margins update automatically. No more guessing which items are profitable.</p>
- <div class="feature-list">
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M4 14l5-10 5 10M6.5 10h5" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Ingredient-level recipe costing</div><div class="feature-item__desc">Every dish broken down to raw ingredient cost, yield loss, and portion size.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9l4 4 8-8" stroke="#2DB84B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Auto-updates when supplier prices change</div><div class="feature-item__desc">Every recipe margin recalculates the moment a supplier price is updated.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="3" width="14" height="12" rx="2" stroke="#2DB84B" stroke-width="1.5"/><path d="M6 7h6M6 10h4" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">What-if scenario pricing</div><div class="feature-item__desc">Simulate price changes or recipe substitutions before committing.</div></div>
- </div>
- </div>
- <div style="margin-top:28px;"><a class="btn btn--primary" href="#">Explore Menu Costing <span class="arrow">&#x2192;</span></a></div>
- </div>
- <div class="module-screen">
- <div class="module-screen__header">
- <div class="module-screen__title">Recipe Card &mdash; Jollof Rice (Full)</div>
- <span class="module-screen__badge badge--warn">Margin: 54%</span>
- </div>
- <div class="module-screen__body">
- <div class="bar-chart">
- <div class="bar-row"><span class="bar-label">Long-grain Rice</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:40%"></div></div><span class="bar-value">&#x20A6;320</span></div>
- <div class="bar-row"><span class="bar-label">Tomato Base</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:22%"></div></div><span class="bar-value">&#x20A6;180</span></div>
- <div class="bar-row"><span class="bar-label">Chicken Stock</span><div class="bar-track"><div class="bar-fill bar-fill--amber" style="width:30%"></div></div><span class="bar-value">&#x20A6;240</span></div>
- <div class="bar-row"><span class="bar-label">Palm Oil</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:12%"></div></div><span class="bar-value">&#x20A6;95</span></div>
- <div class="bar-row"><span class="bar-label">Spice Mix</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:9%"></div></div><span class="bar-value">&#x20A6;75</span></div>
- </div>
- <div class="mini-stats" style="margin-top:16px;">
- <div class="mini-stat"><div class="mini-stat__val">&#x20A6;910</div><div class="mini-stat__lbl">Total Cost</div></div>
- <div class="mini-stat"><div class="mini-stat__val">&#x20A6;2,000</div><div class="mini-stat__lbl">Sell Price</div></div>
- <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">54%</div><div class="mini-stat__lbl">Margin</div></div>
- </div>
- </div>
- </div>
- </div>
-
- <!-- PROCUREMENT PANEL -->
- <div class="module-panel" id="panel-procurement">
- <div>
- <div class="t-eyebrow" style="margin-bottom:12px;">Procurement &amp; Supply Chain</div>
-
- <h3 class="t-h2" style="font-size:1.7rem;">Control What You Buy.<br>Catch Price Creep Early.</h3>
- <p class="t-body" style="margin-top:14px;">Every purchase order, every supplier price, every delivery — tracked in one place. When a supplier raises their price, Bountip flags it before it quietly erodes your food cost.</p>
- <div class="feature-list">
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 5h12l-1.5 7H4.5L3 5z" stroke="#2DB84B" stroke-width="1.5"/><circle cx="6.5" cy="14.5" r="1.5" stroke="#2DB84B" stroke-width="1.3"/><circle cx="11.5" cy="14.5" r="1.5" stroke="#2DB84B" stroke-width="1.3"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Purchase order creation and approval workflows</div><div class="feature-item__desc">Create, approve, and track POs without leaving the platform.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 3v12M3 9h12" stroke="#2DB84B" stroke-width="1.7" stroke-linecap="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Supplier price change alerts</div><div class="feature-item__desc">Instant notification when any supplier price deviates from your agreed rate.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="2" width="14" height="14" rx="3" stroke="#2DB84B" stroke-width="1.5"/><path d="M6 9l2 2 4-4" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Invoice reconciliation</div><div class="feature-item__desc">Match every delivery against the original purchase order and flag discrepancies automatically.</div></div>
- </div>
- </div>
- <div style="margin-top:28px;"><a class="btn btn--primary" href="#">Explore Procurement <span class="arrow">&#x2192;</span></a></div>
- </div>
- <div class="module-screen">
- <div class="module-screen__header">
- <div class="module-screen__title">Supplier Comparison &mdash; Chicken Breast</div>
- <span class="module-screen__badge badge--warn">Price Alert</span>
- </div>
- <div class="module-screen__body">
- <div class="bar-chart">
- <div class="bar-row"><span class="bar-label">FreshFarm Ltd</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:62%"></div></div><span class="bar-value">&#x20A6;1,850/kg</span></div>
- <div class="bar-row"><span class="bar-label">Lagos Meats</span><div class="bar-track"><div class="bar-fill bar-fill--amber" style="width:74%"></div></div><span class="bar-value">&#x20A6;2,100/kg</span></div>
- <div class="bar-row"><span class="bar-label">NaijaPro</span><div class="bar-track"><div class="bar-fill bar-fill--red" style="width:88%"></div></div><span class="bar-value" style="color:#F87171">&#x20A6;2,450/kg &#x2191;</span></div>
- </div>
- <div class="mini-stats" style="margin-top:16px;">
- <div class="mini-stat"><div class="mini-stat__val">3</div><div class="mini-stat__lbl">Suppliers</div></div>
- <div class="mini-stat"><div class="mini-stat__val" style="color:#F87171">+24%</div><div class="mini-stat__lbl">Price Delta</div></div>
- <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">&#x20A6;600</div><div class="mini-stat__lbl">Saveable/kg</div></div>
- </div>
- </div>
- </div>
- </div>
-
- <!-- ANALYTICS PANEL -->
- <div class="module-panel" id="panel-analytics">
- <div>
- <div class="t-eyebrow" style="margin-bottom:12px;">Analytics &amp; Forecasting</div>
- <h3 class="t-h2" style="font-size:1.7rem;">Your Food Cost. Live.<br>Not at Month-End.</h3>
-
- <p class="t-body" style="margin-top:14px;">Bountip turns operational data into decisions — daily food cost %, waste trends, demand forecasts, and location benchmarks. The numbers you need, when you still have time to act.</p>
- <div class="feature-list">
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 15h14M4 11V7M7.5 11V4M11 11V6M14.5 11V9" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Live food cost % by day, week, and month</div><div class="feature-item__desc">No more waiting for month-end to discover a cost problem.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 12l4-5 3 3 4-6 4 3" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Demand forecasting by daypart</div><div class="feature-item__desc">Forecast demand by time of day, day of week, and seasonality to reduce over-production.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="#2DB84B" stroke-width="1.5"/><path d="M9 5v4l3 1.5" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Cross-location performance benchmarking</div><div class="feature-item__desc">See which sites are performing and which are outliers — at a glance.</div></div>
- </div>
- </div>
- <div style="margin-top:28px;"><a class="btn btn--primary" href="#">Explore Analytics <span class="arrow">&#x2192;</span></a></div>
- </div>
- <div class="module-screen">
- <div class="module-screen__header">
- <div class="module-screen__title">Food Cost Trend &mdash; Last 30 Days</div>
- <span class="module-screen__badge badge--live">Real-time</span>
- </div>
- <div class="module-screen__body">
- <!-- Simple sparkline as SVG bars -->
- <svg viewBox="0 0 320 90" style="width:100%;height:90px;margin-bottom:12px;">
- <defs><linearGradient id="trendGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2DB84B" stop-opacity=".25"/><stop offset="100%" stop-color="#2DB84B" stop-opacity="0"/></linearGradient></defs>
- <polyline points="0,60 32,55 64,65 96,50 128,58 160,45 192,52 224,38 256,42 288,35 320,30" fill="none" stroke="#2DB84B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
- <polyline points="0,60 32,55 64,65 96,50 128,58 160,45 192,52 224,38 256,42 288,35 320,30 320,90 0,90" fill="url(#trendGrad)"/>
- <!-- Target line -->
- <line x1="0" y1="48" x2="320" y2="48" stroke="#F5A623" stroke-width="1" stroke-dasharray="4 3"/>
- <text x="4" y="45" fill="#F5A623" font-size="8" font-family="DM Mono">Target: 32%</text>
- </svg>
- <div class="mini-stats">
- <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">31.4%</div><div class="mini-stat__lbl">Current</div></div>
- <div class="mini-stat"><div class="mini-stat__val">35.2%</div><div class="mini-stat__lbl">Last Month</div></div>
- <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">&#x2212;3.8%</div><div class="mini-stat__lbl">Improvement</div></div>
- </div>
- </div>
- </div>
- </div>
-
- <!-- MULTI-LOCATION PANEL -->
- <div class="module-panel" id="panel-multilocation">
- <div>
- <div class="t-eyebrow" style="margin-bottom:12px;">Multi-Location Control</div>
- <h3 class="t-h2" style="font-size:1.7rem;">1 Location or 20 &mdash;<br>Same Level of Control.</h3>
- <p class="t-body" style="margin-top:14px;">As you scale, inconsistency becomes the enemy. Bountip lets you push standard recipes, monitor every site's performance, and spot the outliers — from one dashboard.</p>
- <div class="feature-list">
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="5" cy="5" r="2.5" stroke="#2DB84B" stroke-width="1.5"/><circle cx="13" cy="5" r="2.5" stroke="#2DB84B" stroke-width="1.5"/><circle cx="9" cy="13" r="2.5" stroke="#2DB84B" stroke-width="1.5"/><path d="M5 7.5V10a4 4 0 004 3M13 7.5V10a4 4 0 01-4 3" stroke="#2DB84B" stroke-width="1.5"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Consolidated view across all locations</div><div class="feature-item__desc">One login, every site — food cost, waste, variance, and procurement in a single view.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2L3 6v9h12V6L9 2z" stroke="#2DB84B" stroke-width="1.5" stroke-linejoin="round"/><path d="M7 11h4" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Centralised recipe master — push to all sites</div><div class="feature-item__desc">Update a recipe at HQ and it propagates to every location instantly.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9l4 4 8-8" stroke="#2DB84B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Role-based access — HQ to kitchen staff</div><div class="feature-item__desc">Granular permissions so every team member sees exactly what they need.</div></div>
- </div>
- </div>
- <div style="margin-top:28px;"><a class="btn btn--primary" href="#">Explore Multi-Location <span class="arrow">&#x2192;</span></a></div>
- </div>
- <div class="module-screen">
- <div class="module-screen__header">
- <div class="module-screen__title">Location Benchmarks &mdash; All Sites</div>
- <span class="module-screen__badge badge--live">5 Locations</span>
- </div>
- <div class="module-screen__body">
- <div class="bar-chart">
- <div class="bar-row"><span class="bar-label">Lagos Victoria</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:63%"></div></div><span class="bar-value" style="color:var(--green)">31.4%</span></div>
- <div class="bar-row"><span class="bar-label">Abuja Central</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:67%"></div></div><span class="bar-value">33.8%</span></div>
- <div class="bar-row"><span class="bar-label">PH Harbour</span><div class="bar-track"><div class="bar-fill bar-fill--amber" style="width:74%"></div></div><span class="bar-value" style="color:var(--amber)">36.9%</span></div>
- <div class="bar-row"><span class="bar-label">Ikeja Branch</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:61%"></div></div><span class="bar-value" style="color:var(--green)">30.8%</span></div>
- <div class="bar-row"><span class="bar-label">Lekki Phase 1</span><div class="bar-track"><div class="bar-fill bar-fill--red" style="width:82%"></div></div><span class="bar-value" style="color:#F87171">41.2%</span></div>
- </div>
- <div class="mini-stats" style="margin-top:16px;">
- <div class="mini-stat"><div class="mini-stat__val">34.8%</div><div class="mini-stat__lbl">Group Avg</div></div>
- <div class="mini-stat"><div class="mini-stat__val" style="color:#F87171">Lekki</div><div class="mini-stat__lbl">Needs Review</div></div>
- <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">Ikeja</div><div class="mini-stat__lbl">Best Site</div></div>
- </div>
- </div>
- </div>
- </div>
-
- </section>
-
- <!-- HOW IT WORKS -->
-
- <section class="section section--tinted">
- <div class="container">
- <div class="section-header section-header--centred">
- <div class="t-eyebrow" style="margin-bottom:14px;">Getting Started</div>
- <h2 class="t-h2">Up and Running in Days. Not Months.</h2>
- <p class="section-header__sub">Bountip is modular. Start with one module. Add more as you scale. Build at your pace.</p>
- </div>
- <div class="steps">
- <div class="step">
- <div class="step__num">1</div>
- <h3 class="step__title">Connect</h3>
- <p class="step__desc">Link your POS, upload your recipes, and add your suppliers. Bountip pulls in your sales data and starts building your cost picture immediately.</p>
- <p class="step__compat">Compatible with Toast, Square, Moniepoint, and any POS with an API.</p>
- </div>
- <div class="step">
- <div class="step__num">2</div>
- <h3 class="step__title">Track</h3>
- <p class="step__desc">From day one, every sale depletes your stock, every purchase updates your cost, and every variance gets flagged. Your food cost becomes a live number.</p>
- </div>
- <div class="step">
- <div class="step__num">3</div>
- <h3 class="step__title">Optimise</h3>
- <p class="step__desc">Identify which dishes drain margin. Catch which locations overspend. Adjust procurement before costs spiral. Decide on what is actually happening — today.</p>
- </div>
- </div>
-</div>
-
- </section>
-
- <!-- DIFFERENTIATION -->
-
- <section class="section">
- <div class="container">
- <div class="section-header">
- <div class="t-eyebrow" style="margin-bottom:14px;">Why Bountip</div>
- <h2 class="t-h2">Your POS Tells You What You Sold.<br>Bountip Tells You What It Cost You.</h2>
- <p class="section-header__sub">That is the number that determines whether your restaurant is actually profitable. Most operators find out too late. Bountip makes it visible in real time.</p>
- </div>
- <div style="overflow-x:auto; margin-bottom:56px;">
- <table class="comp-table">
- <thead>
- <tr>
- <th>Capability</th>
- <th>Your POS</th>
- <th>Inventory Tools</th>
- <th class="col-b">Bountip</th>
- </tr>
- </thead>
- <tbody>
- <tr><td>Sales tracking</td><td><span class="check check--yes"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#1E9438" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td><td><span class="check check--no"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="#D5E5DC" stroke-width="1.7" stroke-linecap="round"/></svg></span></td><td class="col-b"><span class="check check--yes"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#1E9438" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span> via integration</td></tr>
- <tr><td>Ingredient-level inventory</td><td><span class="check check--no"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="#D5E5DC" stroke-width="1.7" stroke-linecap="round"/></svg></span></td><td><span class="check check--yes"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#1E9438" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td><td class="col-b"><span class="check check--yes"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#1E9438" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span> real-time</td></tr>
- <tr><td>Recipe &amp; menu costing</td><td><span class="check check--no"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="#D5E5DC" stroke-width="1.7" stroke-linecap="round"/></svg></span></td><td><span class="check check--part"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7h8" stroke="#F5A623" stroke-width="1.7" stroke-linecap="round"/></svg> limited</span></td><td class="col-b"><span class="check check--yes"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#1E9438" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span> auto-updating</td></tr>
- <tr><td>Procurement management</td><td><span class="check check--no"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="#D5E5DC" stroke-width="1.7" stroke-linecap="round"/></svg></span></td><td><span class="check check--no"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="#D5E5DC" stroke-width="1.7" stroke-linecap="round"/></svg></span></td><td class="col-b"><span class="check check--yes"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#1E9438" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span> full PO workflow</td></tr>
- <tr><td>Live food cost %</td><td><span class="check check--no"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="#D5E5DC" stroke-width="1.7" stroke-linecap="round"/></svg></span></td><td><span class="check check--no"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="#D5E5DC" stroke-width="1.7" stroke-linecap="round"/></svg></span></td><td class="col-b"><span class="check check--yes"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#1E9438" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span> daily</td></tr>
- <tr><td>Multi-location ops control</td><td><span class="check check--part"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7h8" stroke="#F5A623" stroke-width="1.7" stroke-linecap="round"/></svg> reporting only</span></td><td><span class="check check--part"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7h8" stroke="#F5A623" stroke-width="1.7" stroke-linecap="round"/></svg> limited</span></td><td class="col-b"><span class="check check--yes"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#1E9438" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span> full control</td></tr>
- <tr><td>Offline mode</td><td><span class="check check--no"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="#D5E5DC" stroke-width="1.7" stroke-linecap="round"/></svg></span></td><td><span class="check check--no"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 4l6 6M10 4l-6 6" stroke="#D5E5DC" stroke-width="1.7" stroke-linecap="round"/></svg></span></td><td class="col-b"><span class="check check--yes"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#1E9438" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td></tr>
- </tbody>
- </table>
- </div>
-
- <div class="diff-blocks">
- <div class="diff-block">
- <div class="diff-block__icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="8" r="4" stroke="#2DB84B" stroke-width="1.6"/><path d="M3 19c0-3.3 3.6-6 8-6s8 2.7 8 6" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round"/></svg></div>
- <div class="diff-block__title">Built for Your Market</div>
- <div class="diff-block__desc">Designed for Nigeria and the UK. Offline mode, multi-currency, and supplier workflows tuned for local operating conditions.</div>
- </div>
- <div class="diff-block">
- <div class="diff-block__icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="3" y="3" width="7" height="7" rx="2" stroke="#2DB84B" stroke-width="1.6"/><rect x="12" y="3" width="7" height="7" rx="2" stroke="#2DB84B" stroke-width="1.6"/><rect x="3" y="12" width="7" height="7" rx="2" stroke="#2DB84B" stroke-width="1.6"/><rect x="12" y="12" width="7" height="7" rx="2" stroke="#2DB84B" stroke-width="1.6"/></svg></div>
- <div class="diff-block__title">Modular Deployment</div>
- <div class="diff-block__desc">Start with one module. Add more as you scale. You never pay for what you are not using yet.</div>
- </div>
- <div class="diff-block">
- <div class="diff-block__icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="3" y="5" width="16" height="13" rx="2.5" stroke="#2DB84B" stroke-width="1.6"/><path d="M7 5V4a2 2 0 014 0v1M11 5V4a2 2 0 014 0v1" stroke="#2DB84B" stroke-width="1.5"/><path d="M7 11h8M7 14h5" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
- <div class="diff-block__title">System of Record</div>
- <div class="diff-block__desc">The longer you use Bountip, the more valuable your operational data becomes. Historical benchmarks, forecasting accuracy, and supplier intelligence build over time.</div>
- </div>
- </div>
-</div>
-
- </section>
-
- <!-- SOCIAL PROOF -->
-
- <section class="section section--tinted">
- <div class="container">
- <div class="section-header section-header--centred">
- <div class="t-eyebrow" style="margin-bottom:14px;">Trusted by Restaurant Operators</div>
- <h2 class="t-h2">Real Numbers. Real Operations.</h2>
- </div>
- <div class="proof-stats">
- <div class="proof-stat"><div class="proof-stat__num">&#x20A6;5.2B+</div><div class="proof-stat__lbl">Sales processed</div></div>
- <div class="proof-stat"><div class="proof-stat__num">50+</div><div class="proof-stat__lbl">Restaurants onboarded</div></div>
- <div class="proof-stat"><div class="proof-stat__num">388K+</div><div class="proof-stat__lbl">Orders tracked</div></div>
- <div class="proof-stat"><div class="proof-stat__num" style="font-size:2rem;">4.2%</div><div class="proof-stat__lbl">Avg. food cost reduction</div></div>
- </div>
-
- <div class="proof-quote">
- <div class="proof-quote__mark">"</div>
- <p class="proof-quote__text">Before Bountip, we were guessing our food cost at the end of every month. Now I see it every morning. We cut waste by 30% in the first eight weeks — and we finally know which dishes are actually making us money.</p>
- <div class="proof-quote__author">
- <div class="proof-quote__avatar">AO</div>
- <div>
- <div class="proof-quote__name">Adebayo Okafor</div>
- <div class="proof-quote__role">Operations Director, Taste of Lagos Group &middot; 4 Locations</div>
- </div>
- </div>
- </div>
-</div>
-
- </section>
-
- <!-- ROI -->
-
- <section class="section">
- <div class="container">
- <div class="section-header">
- <div class="t-eyebrow" style="margin-bottom:14px;">The Business Case</div>
- <h2 class="t-h2">If Your Food Cost Is 35%,<br>It Should Be 30%.<br>That Difference Is Your Profit.</h2>
- <p class="section-header__sub" style="margin-top:16px;">A 2–5% reduction in food cost does not sound like much. On &#x20A6;50M in monthly revenue, it is &#x20A6;1–2.5M back in your pocket — every month.</p>
- </div>
- <div class="roi-blocks">
- <div class="roi-block">
- <div class="roi-block__icon-wrap"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#2DB84B" stroke-width="1.7"/><path d="M12 7v5l3 2" stroke="#2DB84B" stroke-width="1.7" stroke-linecap="round"/></svg></div>
- <div class="roi-block__title">Reduce Food Cost</div>
- <div class="roi-block__desc">Ingredient-level visibility catches the losses your POS never could. Operators typically see a 3–6% food cost reduction within the first 90 days.</div>
- </div>
- <div class="roi-block">
- <div class="roi-block__icon-wrap"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M8 20l4-4 4 4M12 16V8" stroke="#2DB84B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12H3M21 12h-2M6.3 6.3L4.9 4.9M19.1 4.9l-1.4 1.4" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
- <div class="roi-block__title">Cut Waste</div>
- <div class="roi-block__desc">Waste logging and demand forecasting reduce over-production and spoilage. What gets measured gets managed.</div>
- </div>
- <div class="roi-block">
- <div class="roi-block__icon-wrap"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 17l5-5 4 4 9-9" stroke="#2DB84B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
- <div class="roi-block__title">Protect Your Margins</div>
- <div class="roi-block__desc">When supplier prices rise, Bountip flags it immediately — so you can reprice, re-engineer, or reselect before it hits your P&amp;L.</div>
- </div>
- </div>
-
- <div class="roi-anchor">
- <p class="roi-anchor__stat">Restaurants using Bountip reduce food cost by an average of <span>4.2%</span> within 90 days.</p>
- <div style="margin-top:28px; display:flex; align-items:center; justify-content:center; gap:16px; flex-wrap:wrap;">
- <a class="btn btn--primary" href="#">
- <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="1" y="3" width="12" height="9" rx="1.5" stroke="white" stroke-width="1.4"/><path d="M5 7h4M7 5v4" stroke="white" stroke-width="1.4" stroke-linecap="round"/></svg>
- Calculate Your Savings
- </a>
- <a class="btn btn--outline" href="#">Book a Demo</a>
- </div>
- </div>
-</div>
-
- </section>
-
- <!-- CTA -->
-
- <section class="cta-section">
+<!-- CTA -->
+<section class="cta-section">
  <div class="container cta-section__inner">
- <h2 class="cta-section__headline">See Your <em>True Food Cost</em>.<br>For the First Time.</h2>
- <p class="cta-section__sub">Book a 30-minute demo. We will show you exactly how Bountip works for your operation — and what it would mean for your margins.</p>
+ <h2 class="cta-section__headline">See Your <em>True Food Cost.</em><br>For the First Time.</h2>
+ <p class="cta-section__sub">Book a 30-minute demo. We'll show you exactly how Bountip works — and what it means for your margins.</p>
  <div class="cta-section__actions">
- <a class="btn btn--primary-lg" href="#">
- <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="3" width="14" height="11" rx="2" stroke="white" stroke-width="1.5"/><path d="M6 3V2A2 2 0 0110 2v1" stroke="white" stroke-width="1.5"/><path d="M1 8h14" stroke="white" stroke-width="1.5"/></svg>
- Book a Demo
- </a>
- <a class="btn btn--ghost" href="#">Explore the Platform</a>
- </div>
- <div class="cta-trust">
- <div class="cta-trust__item"><span class="cta-trust__check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#00E5A0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span> No commitment required</div>
- <div class="cta-trust__item"><span class="cta-trust__check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#00E5A0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Setup in days, not months</div>
- <div class="cta-trust__item"><span class="cta-trust__check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="#00E5A0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Works alongside your existing POS</div>
+ <a class="btn btn–primary-lg" href="#">Book a Demo</a>
+ <a class="btn btn–ghost" href="#">Explore the Platform</a>
  </div>
  </div>
- </section>
+</section>
 
- <!-- FOOTER -->
-
- <footer class="footer">
+<!-- FOOTER -->
+<footer class="footer">
  <div class="container">
  <div class="footer__grid">
- <div class="footer__brand">
+ <div>
  <div class="footer__logo">
  <svg width="32" height="32" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="#2DB84B"/><rect x="10" y="8" width="4" height="20" rx="2" fill="white"/><path d="M16 8h6a6 6 0 010 12h-6V8z" fill="white" opacity=".85"/><path d="M16 14h7a5 5 0 010 10h-7V14z" fill="white"/></svg>
  <span class="footer__logo-text">BOUNTIP</span>
@@ -1405,52 +477,18 @@ font-weight: 600; font-size: .875rem; color: var(–ink-300);
  <div>
  <div class="footer__col-title">Product</div>
  <div class="footer__links">
- <a href="#" class="footer__link">Features</a>
- <a href="#" class="footer__link">Pricing</a>
- <a href="#" class="footer__link">Security</a>
- <a href="#" class="footer__link">API</a>
- </div>
- </div>
- <div>
- <div class="footer__col-title">Company</div>
- <div class="footer__links">
- <a href="#" class="footer__link">About</a>
- <a href="#" class="footer__link">Blog</a>
- <a href="#" class="footer__link">Careers</a>
- <a href="#" class="footer__link">Contact</a>
- </div>
- </div>
- <div>
- <div class="footer__col-title">Legal</div>
- <div class="footer__links">
- <a href="#" class="footer__link">Privacy</a>
- <a href="#" class="footer__link">Terms</a>
- <a href="#" class="footer__link">Cookie Policy</a>
- </div>
- </div>
- </div>
-
- <div class="footer__bottom">
- <span>&copy; 2026 Bountip. All rights reserved.</span>
- <span>Built for restaurant operators in Nigeria and the UK</span>
- </div>
- </div>
- <div>
- <div class="footer__col-title">Product</div>
- <div class="footer__links">
- <a href="#" class="footer__link">Inventory Management</a>
+ <a href="#" class="footer__link">Inventory</a>
  <a href="#" class="footer__link">Menu Costing</a>
  <a href="#" class="footer__link">Procurement</a>
  <a href="#" class="footer__link">Analytics</a>
- <a href="#" class="footer__link">Multi-Location</a>
  </div>
  </div>
  <div>
  <div class="footer__col-title">Solutions</div>
  <div class="footer__links">
  <a href="#" class="footer__link">Independent Restaurants</a>
- <a href="#" class="footer__link">Multi-Location Operators</a>
- <a href="#" class="footer__link">Enterprise Chains</a>
+ <a href="#" class="footer__link">Multi-Location</a>
+ <a href="#" class="footer__link">Enterprise</a>
  </div>
  </div>
  <div>
@@ -1458,323 +496,27 @@ font-weight: 600; font-size: .875rem; color: var(–ink-300);
  <div class="footer__links">
  <a href="#" class="footer__link">About</a>
  <a href="#" class="footer__link">Blog</a>
- <a href="#" class="footer__link">Case Studies</a>
- <a href="#" class="footer__link">Pricing</a>
  <a href="#" class="footer__link">Contact</a>
+ <a href="#" class="footer__link">Privacy</a>
  </div>
  </div>
  </div>
- <div class="footer__bottom">
+ <div style="border-top:1px solid rgba(255,255,255,.07);padding-top:24px;display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:rgba(255,255,255,.25);">
  <span>&copy; 2025 Bountip Ltd. All rights reserved.</span>
- <div style="display:flex;gap:24px;">
- <a class="footer__link" href="#">Privacy Policy</a>
- <a class="footer__link" href="#">Terms of Service</a>
  </div>
  </div>
- </div>
- </footer>
+</footer>
 
-</div><!-- end homepage page -->
-
-<!-- ═══════════════════════════════════════════════════════════════
- PAGE 2: SOLUTIONS PAGE
-════════════════════════════════════════════════════════════════ -->
-
-<div class="page" id="page-solutions">
-
- <section class="solutions-hero">
- <div class="container solutions-hero__inner">
- <div class="t-eyebrow t-eyebrow--light" style="margin-bottom:16px;">Solutions</div>
- <h1 class="t-display" style="margin:0 auto;text-align:center;max-width:20ch;">
- Built for Every Stage of Your <em>Restaurant</em>
- </h1>
- <p class="solutions-hero__sub">Whether you run one kitchen or twenty, Bountip adapts to your scale — without adding complexity you do not need.</p>
- </div>
- </section>
-
- <section style="padding-bottom:80px;background:var(--canvas);">
- <div class="container">
- <div class="segment-cards">
- <div class="segment-card">
- <div class="segment-card__icon">
- <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M4 22V10l10-6 10 6v12" stroke="#2DB84B" stroke-width="1.8" stroke-linejoin="round"/><rect x="10" y="14" width="8" height="8" rx="1.5" stroke="#2DB84B" stroke-width="1.6"/></svg>
- </div>
- <div class="segment-card__title">Independent Restaurants</div>
- <div class="segment-card__desc">Get control of your food cost from day one. No enterprise complexity — just the visibility you need to protect your margins.</div>
- <div class="segment-card__modules">
- <span class="module-tag">Inventory</span>
- <span class="module-tag">Menu Costing</span>
- <span class="module-tag">Analytics</span>
- </div>
- <div style="margin-top:20px;"><a class="btn--text" href="#">See how it works <span class="arrow">&#x2192;</span></a></div>
- </div>
-
- <div class="segment-card">
- <div class="segment-card__icon">
- <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="8" width="10" height="14" rx="1.5" stroke="#2DB84B" stroke-width="1.7"/><rect x="15" y="5" width="10" height="17" rx="1.5" stroke="#2DB84B" stroke-width="1.7"/><path d="M6 13h4M6 16h4M18 10h4M18 13h4M18 16h4" stroke="#2DB84B" stroke-width="1.4" stroke-linecap="round"/></svg>
- </div>
- <div class="segment-card__title">Multi-Location Operators</div>
- <div class="segment-card__desc">Standardise operations across every site without losing local flexibility. One view, every kitchen, full control.</div>
- <div class="segment-card__modules">
- <span class="module-tag">Multi-Location</span>
- <span class="module-tag">Procurement</span>
- <span class="module-tag">Analytics</span>
- </div>
- <div style="margin-top:20px;"><a class="btn--text" href="#">See how it works <span class="arrow">&#x2192;</span></a></div>
- </div>
-
- <div class="segment-card">
- <div class="segment-card__icon">
- <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="2" y="6" width="24" height="17" rx="2.5" stroke="#2DB84B" stroke-width="1.7"/><path d="M8 14h12M8 18h8" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="11" r="2.5" stroke="#2DB84B" stroke-width="1.5"/></svg>
- </div>
- <div class="segment-card__title">Enterprise Chains</div>
- <div class="segment-card__desc">Make food cost a live number, not a monthly reckoning. The system of record for large-scale restaurant operations.</div>
- <div class="segment-card__modules">
- <span class="module-tag">Full Platform</span>
- <span class="module-tag">API Access</span>
- <span class="module-tag">Custom Reporting</span>
- </div>
- <div style="margin-top:20px;"><a class="btn--text" href="#">Talk to our team <span class="arrow">&#x2192;</span></a></div>
- </div>
-
- </div>
- </div>
-
- </section>
-
- <!-- Positioning diagram -->
-
- <section class="section section--tinted">
- <div class="container">
- <div class="section-header section-header--centred">
- <div class="t-eyebrow" style="margin-bottom:14px;">Where Bountip Sits</div>
- <h2 class="t-h2">The Missing Layer Between<br>Your POS and Your Profit</h2>
- <p class="section-header__sub">Your POS handles transactions. Your accountant handles the books. Bountip owns the operational middle — the layer that connects what you sell to what it costs you.</p>
- </div>
- <div class="pos-diagram">
- <div class="pos-node pos-node--pos">
- <div class="pos-node__label">Transaction Layer</div>
- <div class="pos-node__name">POS Systems</div>
- <div class="pos-node__sub">Toast &middot; Square &middot; Moniepoint</div>
- </div>
- <div class="pos-arrow pos-arrow--green">
- <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M6 14h16M17 9l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
- </div>
- <div class="pos-node pos-node--bountip">
- <div class="pos-node__label">Operational Layer</div>
- <div class="pos-node__name">Bountip</div>
- <div class="pos-node__sub">Inventory &middot; Costing &middot; Procurement &middot; Analytics</div>
- </div>
- <div class="pos-arrow pos-arrow--green">
- <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M6 14h16M17 9l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
- </div>
- <div class="pos-node pos-node--erp">
- <div class="pos-node__label">Financial Layer</div>
- <div class="pos-node__name">ERP / Finance</div>
- <div class="pos-node__sub">NetSuite &middot; Xero &middot; QuickBooks</div>
- </div>
- </div>
- </div>
-
- </section>
-
- <!-- CTA repeated -->
-
- <section class="cta-section">
- <div class="container cta-section__inner">
- <h2 class="cta-section__headline">Find the Right Plan<br>for Your <em>Operation</em></h2>
- <p class="cta-section__sub">Talk to our team and we will show you exactly how Bountip maps to your current setup — and what it would take to get started.</p>
- <div class="cta-section__actions">
- <a class="btn btn--primary-lg" href="#">Book a Demo</a>
- <a class="btn btn--ghost" href="#">View Pricing</a>
- </div>
- </div>
- </section>
-
-</div><!-- end solutions page -->
-
-<!-- ═══════════════════════════════════════════════════════════════
- PAGE 3: PRODUCT PAGE — INVENTORY MANAGEMENT
-════════════════════════════════════════════════════════════════ -->
-
-<div class="page" id="page-product">
-
- <!-- Product hero — dark, focused -->
-
- <section style="background:var(--dark-bg);padding:120px 0 80px;position:relative;overflow:hidden;">
- <div style="position:absolute;inset:0;background:radial-gradient(ellipse 55% 50% at 60% 40%, rgba(45,184,75,.14) 0%, transparent 65%);pointer-events:none;"></div>
- <div class="container" style="position:relative;z-index:1;">
- <div class="grid-2">
- <div>
- <div style="display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:rgba(45,184,75,.12);border:1px solid rgba(45,184,75,.2);margin-bottom:24px;">
- <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="1.5" y="1.5" width="11" height="11" rx="2" stroke="#00E5A0" stroke-width="1.4"/><path d="M4 7h6M7 4v6" stroke="#00E5A0" stroke-width="1.4" stroke-linecap="round"/></svg>
- <span style="font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mint);">Inventory Management</span>
- </div>
- <h1 class="t-display" style="font-size:clamp(2.2rem,4.5vw,3.8rem);">
- Know Exactly What You Have.<br>Before You <em>Run Out</em>.
- </h1>
- <p style="font-size:1.05rem;line-height:1.65;color:rgba(255,255,255,.55);max-width:46ch;margin-top:20px;">
- Real-time stock levels by ingredient, location, and unit. Automated depletion as sales happen. Variance reports that reveal the gap between what should be used and what actually was.
- </p>
- <div style="display:flex;gap:14px;margin-top:32px;flex-wrap:wrap;">
- <a class="btn btn--primary-lg" href="#">Book a Demo</a>
- <a class="btn btn--ghost" href="#">Watch 3-min Overview</a>
- </div>
- </div>
- <!-- Product screenshot -->
- <div class="dash-mock">
- <div class="dash-mock__topbar">
- <div class="dash-mock__title">Inventory &mdash; All Locations</div>
- <div class="live-badge"><div class="live-badge__dot"></div> Live</div>
- </div>
- <div class="dash-mock__kpis">
- <div class="kpi"><div class="kpi__label">Items Tracked</div><div class="kpi__value kpi__value--green">247</div><div class="kpi__delta">across 5 locations</div></div>
- <div class="kpi"><div class="kpi__label">Low Stock Alerts</div><div class="kpi__value kpi__value--amber">4</div><div class="kpi__delta">requires action</div></div>
- <div class="kpi"><div class="kpi__label">Today's Variance</div><div class="kpi__value kpi__value--red">&#x2212;&#x20A6;22K</div><div class="kpi__delta">3 items flagged</div></div>
- </div>
- <div class="dash-mock__table-head">
- <div class="th">Ingredient</div><div class="th">Stock</div><div class="th">Expected</div><div class="th">Actual</div><div class="th">Status</div>
- </div>
- <div class="dash-mock__rows">
- <div class="dash-row"><div class="dash-cell dash-cell--name">Chicken Breast</div><div class="dash-cell dash-cell--number">41.2 kg</div><div class="dash-cell dash-cell--number">48 kg</div><div class="dash-cell dash-cell--number">&#x2212;6.8 kg</div><div class="dash-cell"><span class="variance-pill variance-pill--alert">&#x2212;14%</span></div></div>
- <div class="dash-row"><div class="dash-cell dash-cell--name">Tomato Paste</div><div class="dash-cell dash-cell--number">11.4 kg</div><div class="dash-cell dash-cell--number">12 kg</div><div class="dash-cell dash-cell--number">&#x2212;0.6 kg</div><div class="dash-cell"><span class="variance-pill variance-pill--warn">&#x2212;5%</span></div></div>
- <div class="dash-row"><div class="dash-cell dash-cell--name">Jasmine Rice</div><div class="dash-cell dash-cell--number">79.2 kg</div><div class="dash-cell dash-cell--number">80 kg</div><div class="dash-cell dash-cell--number">&#x2212;0.8 kg</div><div class="dash-cell"><span class="variance-pill variance-pill--ok">&#x2212;1%</span></div></div>
- </div>
- </div>
- </div>
- </div>
-
- <!-- Feature deep-dive -->
-
- <section class="section">
- <div class="container">
- <div class="section-header section-header--centred">
- <div class="t-eyebrow" style="margin-bottom:14px;">What It Does</div>
- <h2 class="t-h2">Every Ingredient. Every Location.<br>Every Moment.</h2>
- </div>
- <div class="grid-2" style="gap:48px;">
- <div>
- <div class="feature-list">
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M2 9h14M2 5h14M2 13h8" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Live stock levels — no manual counts</div><div class="feature-item__desc">Inventory depletes automatically as orders are processed through your POS. Real-time, always accurate.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 15l4-4 3 3 5-7" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Automated depletion linked to POS</div><div class="feature-item__desc">Every sale automatically reduces the relevant ingredients based on your recipe setup.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 3L3 7v8h12V7L9 3z" stroke="#2DB84B" stroke-width="1.5" stroke-linejoin="round"/><path d="M7 11h4" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Variance alerts: theoretical vs. actual</div><div class="feature-item__desc">See the gap between what should have been used and what actually was — flagged by ingredient.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 2v14M5 6l4-4 4 4" stroke="#2DB84B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Waste logging by station and shift</div><div class="feature-item__desc">Record and categorise waste as it happens. See patterns over time and trace root causes.</div></div>
- </div>
- <div class="feature-item">
- <div class="feature-icon"><svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="4" width="14" height="11" rx="2" stroke="#2DB84B" stroke-width="1.5"/><path d="M5 8h8M5 11h5" stroke="#2DB84B" stroke-width="1.5" stroke-linecap="round"/></svg></div>
- <div class="feature-item__text"><div class="feature-item__title">Offline mode — works without internet</div><div class="feature-item__desc">Critical for markets with unreliable connectivity. All data syncs automatically when you reconnect.</div></div>
- </div>
- </div>
- </div>
-
- <div>
- <div class="module-screen">
- <div class="module-screen__header">
- <div class="module-screen__title">Variance Report — Week 12</div>
- <span class="module-screen__badge badge--warn">3 Alerts</span>
- </div>
- <div class="module-screen__body">
- <div class="bar-chart">
- <div class="bar-row"><span class="bar-label">Chicken Breast</span><div class="bar-track"><div class="bar-fill bar-fill--red" style="width:86%"></div></div><span class="bar-value" style="color:#F87171">&#x2212;14%</span></div>
- <div class="bar-row"><span class="bar-label">Fish Fillet</span><div class="bar-track"><div class="bar-fill bar-fill--amber" style="width:65%"></div></div><span class="bar-value" style="color:var(--amber)">&#x2212;8%</span></div>
- <div class="bar-row"><span class="bar-label">Tomato Paste</span><div class="bar-track"><div class="bar-fill bar-fill--amber" style="width:50%"></div></div><span class="bar-value" style="color:var(--amber)">&#x2212;5%</span></div>
- <div class="bar-row"><span class="bar-label">Jasmine Rice</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:8%"></div></div><span class="bar-value" style="color:var(--green)">&#x2212;1%</span></div>
- <div class="bar-row"><span class="bar-label">Palm Oil</span><div class="bar-track"><div class="bar-fill bar-fill--green" style="width:12%"></div></div><span class="bar-value" style="color:var(--green)">+1%</span></div>
- </div>
- <div class="mini-stats">
- <div class="mini-stat"><div class="mini-stat__val" style="color:#F87171">&#x20A6;84K</div><div class="mini-stat__lbl">Loss This Week</div></div>
- <div class="mini-stat"><div class="mini-stat__val">247</div><div class="mini-stat__lbl">Items Tracked</div></div>
- <div class="mini-stat"><div class="mini-stat__val" style="color:var(--green)">98.2%</div><div class="mini-stat__lbl">Accuracy</div></div>
- </div>
- </div>
- </div>
- </div>
- </div>
-
- </section>
-
- <!-- Final CTA -->
-
- <section class="cta-section">
- <div class="container cta-section__inner">
- <h2 class="cta-section__headline">Stop Estimating.<br>Start <em>Knowing</em>.</h2>
- <p class="cta-section__sub">See how Inventory Management works for your specific kitchen setup. Book a personalised demo.</p>
- <div class="cta-section__actions">
- <a class="btn btn--primary-lg" href="#">Book a Demo</a>
- <a class="btn btn--ghost" href="#">View All Modules</a>
- </div>
- </div>
- </section>
-
-</div><!-- end product page -->
-
-<!-- JAVASCRIPT -->
 <script>
-function showPage(pageName) {
-  const pages = document.querySelectorAll('.page');
-  const tabs = document.querySelectorAll('.page-tab');
-  pages.forEach(p => p.classList.remove('active'));
-  tabs.forEach(t => t.classList.remove('active'));
-  const targetPage = document.getElementById('page-' + pageName);
-  if (targetPage) {
-    targetPage.classList.add('active');
-    window.scrollTo({ top: 66, behavior: 'smooth' });
-  }
-  const tabIndex = { homepage: 0, solutions: 1, product: 2 };
-  if (tabs[tabIndex[pageName]]) {
-    tabs[tabIndex[pageName]].classList.add('active');
-  }
-}
-
-function showModule(moduleName) {
-  const panels = document.querySelectorAll('.module-panel');
-  const tabs = document.querySelectorAll('.module-tab');
-  panels.forEach(p => p.classList.remove('active'));
-  tabs.forEach(t => t.classList.remove('active'));
-  const targetPanel = document.getElementById('panel-' + moduleName);
-  if (targetPanel) {
-    targetPanel.classList.add('active');
-  }
-  if (event && event.currentTarget) {
-    event.currentTarget.classList.add('active');
-  }
-}
-
 // Nav scroll effect
 window.addEventListener('scroll', () => {
-  const nav = document.getElementById('nav');
-  if (window.scrollY > 10) {
-    nav.classList.add('scrolled');
-  } else {
-    nav.classList.remove('scrolled');
-  }
+ const nav = document.getElementById('nav');
+ if (window.scrollY > 10) {
+ nav.classList.add('scrolled');
+ } else {
+ nav.classList.remove('scrolled');
+ }
 });
-
-// Animate bars on scroll
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.querySelectorAll('.bar-fill').forEach(bar => {
-        const w = bar.style.width;
-        bar.style.width = '0';
-        setTimeout(() => { bar.style.width = w; }, 100);
-      });
-    }
-  });
-}, { threshold: 0.2 });
-
-document.querySelectorAll('.module-screen, .dash-mock').forEach(el => observer.observe(el));
 </script>
 
 </body>
